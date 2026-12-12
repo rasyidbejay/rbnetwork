@@ -3,8 +3,8 @@ title: Programmatic SEO without tripping Google's spam policy
 description: Template pages are not spam by themselves. What Google's scaled content and doorway rules say, and the checks to run before you publish pages at scale.
 topic: seo
 type: analysis
-pubDate: 2026-12-12T06:00:00.000Z
-draft: true
+pubDate: 2026-12-12T05:55:00.000Z
+draft: false
 cover: /images/articles/programmatic-seo-spam-policy.jpg
 coverAlt: Close-up of typewriter typebars in black and white, each one shaped the same.
 coverCredit: Dariusz Maksimik on Pexels

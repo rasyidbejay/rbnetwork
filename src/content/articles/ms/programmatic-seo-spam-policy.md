@@ -3,8 +3,8 @@ title: SEO programatik tanpa melanggar dasar spam Google
 description: Halaman templat bukan spam dengan sendirinya. Apa kata peraturan kandungan berskala dan doorway Google, serta semakan sebelum menerbitkan halaman secara pukal.
 topic: seo
 type: analysis
-pubDate: 2026-12-12T06:00:00.000Z
-draft: true
+pubDate: 2026-12-12T05:55:00.000Z
+draft: false
 cover: /images/articles/programmatic-seo-spam-policy.jpg
 coverAlt: Lengan taip mesin taip dalam hitam putih, semuanya sama bentuk.
 coverCredit: Dariusz Maksimik di Pexels
