@@ -3,8 +3,8 @@ title: WordPress or Astro for a small business site?
 description: A fair comparison for Malaysian small businesses. What each costs to build and run, who can edit it, what needs updates, and when WordPress is the better pick.
 topic: web-development
 type: analysis
-pubDate: 2026-12-12T10:00:00.000Z
-draft: true
+pubDate: 2026-12-13T08:36:00.000Z
+draft: false
 cover: /images/articles/wordpress-vs-astro-small-business.jpg
 coverAlt: Spanners hung in order of size on a teal pegboard, with a red-handled wire brush below.
 coverCredit: Ayub Abdul Rahman on Pexels

@@ -3,8 +3,8 @@ title: WordPress atau Astro untuk tapak perniagaan kecil?
 description: Perbandingan adil bagi perniagaan kecil Malaysia. Kos membina dan menjaga tapak, siapa boleh mengedit, apa perlu dikemas kini, dan bila WordPress lebih sesuai.
 topic: web-development
 type: analysis
-pubDate: 2026-12-12T10:00:00.000Z
-draft: true
+pubDate: 2026-12-13T08:36:00.000Z
+draft: false
 cover: /images/articles/wordpress-vs-astro-small-business.jpg
 coverAlt: Sepana disusun ikut saiz pada papan berlubang hijau kebiruan, dengan berus dawai bertangkai merah di bawah.
 coverCredit: Ayub Abdul Rahman di Pexels
