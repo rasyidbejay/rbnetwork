@@ -5,6 +5,9 @@ topic: seo
 type: guide
 pubDate: 2026-12-18T01:00:00.000Z
 draft: true
+cover: /images/articles/malay-seo-bahasa-malaysia.jpg
+coverAlt: Laptop on a wooden table showing the Google search page, with a cup of coffee beside it.
+coverCredit: Firmbee.com on Pexels
 summary:
   - Google works out a page's language from its visible text, not from the lang attribute or the URL, according to its own documentation updated on 7 December 2026.
   - AI Overviews added Malay in May 2025 and AI Mode added it in October 2025, so Malay pages can be cited in Google's AI answers.
@@ -48,6 +51,8 @@ Three rules follow from that page.
 - **No automatic redirects.** Google advises against sending visitors to another language version without asking. Add a visible switch and let people choose.
 
 Use hreflang to tell Google which pages are translations of each other. This site links each English page to its Malay twin under `/ms/`, plus an x-default.
+
+<figure class="ph"><img src="/images/articles/malay-seo-bahasa-malaysia-1.jpg" alt="Google results in Malay for &quot;kedai bunga shah alam&quot;, showing a local map pack with three florists." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Screenshot: Google search in Malay, December 2026</figcaption></figure>
 
 ## Malay now works in Google's AI answers
 

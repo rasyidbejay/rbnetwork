@@ -5,6 +5,9 @@ topic: web-development
 type: guide
 pubDate: 2026-12-26T01:00:00.000Z
 draft: true
+cover: /images/articles/pdpa-website-checklist-malaysia-singapore.jpg
+coverAlt: Komputer riba di depan dinding kosong memaparkan borang pembayaran yang meminta nama, e-mel dan telefon.
+coverCredit: Pavel Danilyuk di Pexels
 summary:
   - PDPA Malaysia menetapkan notis privasi mesti dalam bahasa Melayu dan bahasa Inggeris. Banyak laman web perniagaan hanya ada versi Inggeris.
   - PDPA Malaysia yang dipinda menaikkan denda maksimum kepada RM1 juta dan, mulai 1 Jun 2025, memperkenalkan pegawai perlindungan data, notifikasi kebocoran data dan hak kemudahalihan data.
@@ -53,6 +56,8 @@ Anda tidak boleh menulis notis privasi yang jujur tanpa mengetahui apa yang diku
 - perkhidmatan tempahan atau pembayaran yang dibenamkan
 
 Bagi setiap satu, catat apa yang dikumpul, ke mana data itu pergi dan siapa yang boleh melihatnya. Alat pihak ketiga juga dikira, kerana data itu tetap datang daripada laman anda.
+
+<figure class="ph"><img src="/images/articles/pdpa-website-checklist-malaysia-singapore-1.jpg" alt="Contoh borang hubungan dengan ruangan nama, e-mel, telefon dan mesej, kotak berita dan tawaran yang tidak ditanda, dan pautan notis privasi dalam bahasa Melayu dan Inggeris." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Contoh borang hubungan dengan kotak pemasaran tidak bertanda dan pautan notis privasi</figcaption></figure>
 
 ## Malaysia: apa yang PDPA minta daripada laman web
 

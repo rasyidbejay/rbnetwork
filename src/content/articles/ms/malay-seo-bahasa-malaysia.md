@@ -5,6 +5,9 @@ topic: seo
 type: guide
 pubDate: 2026-12-18T01:00:00.000Z
 draft: true
+cover: /images/articles/malay-seo-bahasa-malaysia.jpg
+coverAlt: Komputer riba di atas meja kayu memaparkan halaman carian Google, dengan secawan kopi di sebelahnya.
+coverCredit: Firmbee.com di Pexels
 summary:
   - Google menentukan bahasa sesuatu halaman melalui teks yang kelihatan, bukan atribut lang atau URL, menurut dokumentasinya yang dikemas kini pada 7 Disember 2026.
   - AI Overviews menyokong bahasa Melayu sejak Mei 2025 dan AI Mode sejak Oktober 2025. Halaman BM boleh dipetik dalam jawapan AI Google.
@@ -48,6 +51,8 @@ Tiga peraturan lahir daripada panduan itu.
 - **Tiada ubah hala automatik.** Google menasihatkan agar pelawat tidak dihantar ke versi bahasa lain tanpa bertanya. Sediakan butang tukar bahasa dan biar mereka memilih.
 
 Guna hreflang untuk memberitahu Google halaman mana yang merupakan terjemahan antara satu sama lain. Laman ini memautkan setiap halaman Inggeris kepada pasangan BMnya di bawah `/ms/`, bersama x-default.
+
+<figure class="ph"><img src="/images/articles/malay-seo-bahasa-malaysia-1.jpg" alt="Hasil Google dalam bahasa Melayu untuk &quot;kedai bunga shah alam&quot;, dengan senarai tempat dan peta tiga kedai bunga." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Tangkapan skrin: carian Google dalam bahasa Melayu, Disember 2026</figcaption></figure>
 
 ## BM kini disokong dalam jawapan AI Google
 

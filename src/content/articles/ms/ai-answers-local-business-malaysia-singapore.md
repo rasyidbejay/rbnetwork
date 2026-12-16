@@ -5,6 +5,9 @@ topic: ai-search
 type: guide
 pubDate: 2026-12-22T01:00:00.000Z
 draft: true
+cover: /images/articles/ai-answers-local-business-malaysia-singapore.jpg
+coverAlt: Kaunter kafe kecil, pekerja beruniform apron menggunakan tablet sementara pelanggan memegang telefon.
+coverCredit: Tim Douglas di Pexels
 summary:
   - Hampir separuh pengguna internet Malaysia menggunakan ChatGPT dalam sebulan lalu, menurut laporan Digital 2026. OpenAI menyatakan pengguna mingguan ChatGPT di Singapura meningkat lebih 50% pada 2026.
   - Google menyatakan halaman perlu diindeks dan layak dipaparkan dengan snippet biasa untuk muncul sebagai pautan dalam AI Overviews atau AI Mode. Tiada fail atau penanda khas AI diperlukan.
@@ -48,6 +51,8 @@ Jawapan ringkas: alat AI menyebut perniagaan yang boleh ditemui dan diterangkann
 Hampir separuh pengguna internet Malaysia (48.4%) menggunakan ChatGPT dalam sebulan lalu, menurut laporan Digital 2026 oleh We Are Social dan Meltwater, berdasarkan data Oktober 2025. Di Singapura, ulasan tahunan OpenAI sendiri bagi 2026 menyatakan pengguna mingguan ChatGPT meningkat lebih 50% berbanding tahun sebelumnya.
 
 Kini orang bertanya kepada alat ini soalan seperti "akauntan terbaik di Petaling Jaya" atau "servis aircon Tampines". Jawapannya menyebut beberapa perniagaan sahaja, bukan sepuluh pautan biru.
+
+<figure class="ph"><img src="/images/articles/ai-answers-local-business-malaysia-singapore-1.jpg" alt="Ikhtisar AI Google dalam bahasa Melayu menjawab &quot;apa itu seo&quot;, dengan sumber dipautkan di sebelah kanan." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Tangkapan skrin: Ikhtisar AI Google dalam bahasa Melayu, Disember 2026</figcaption></figure>
 
 ## Apa yang syarikat AI katakan
 

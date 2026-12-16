@@ -5,6 +5,9 @@ topic: ai-search
 type: guide
 pubDate: 2026-12-22T01:00:00.000Z
 draft: true
+cover: /images/articles/ai-answers-local-business-malaysia-singapore.jpg
+coverAlt: Small cafe counter where a worker in an apron uses a tablet while a customer holds a phone.
+coverCredit: Tim Douglas on Pexels
 summary:
   - Nearly half of Malaysian internet users had used ChatGPT in the past month, according to the Digital 2026 report. OpenAI says weekly ChatGPT users in Singapore grew by more than 50% in 2026.
   - Google says a page needs to be indexed and eligible for a normal snippet to appear as a link in AI Overviews or AI Mode. No special AI file or markup is needed.
@@ -48,6 +51,8 @@ Short answer: AI tools name businesses they can find and describe with confidenc
 Nearly half of Malaysian internet users (48.4%) had used ChatGPT in the past month, according to the Digital 2026 report by We Are Social and Meltwater, with data from October 2025. In Singapore, OpenAI's own 2026 review says weekly ChatGPT users grew by more than 50% year on year.
 
 People now ask these tools for "best accountant in Petaling Jaya" or "aircon servicing Tampines". The answer names a handful of businesses, not ten blue links.
+
+<figure class="ph"><img src="/images/articles/ai-answers-local-business-malaysia-singapore-1.jpg" alt="Google AI Overview in Malay answering &quot;apa itu seo&quot;, with linked sources listed on the right." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Screenshot: Google AI Overview in Malay, December 2026</figcaption></figure>
 
 ## What the AI tools say they use
 

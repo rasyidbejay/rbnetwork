@@ -5,6 +5,9 @@ topic: web-development
 type: guide
 pubDate: 2026-12-30T01:00:00.000Z
 draft: true
+cover: /images/articles/block-ai-crawlers-robots-txt.jpg
+coverAlt: Laptop with a dark code editor open, a coffee mug and a notebook on the desk.
+coverCredit: Daniil Komov on Pexels
 summary:
   - Most business sites should let search crawlers in, so Google and ChatGPT search can show them. Training crawlers are a separate choice.
   - OpenAI says its OAI-SearchBot (search) and GPTBot (training) settings are independent. Blocking GPTBot does not remove you from ChatGPT search.
@@ -87,6 +90,8 @@ Sitemap: https://www.example.com.my/sitemap.xml
 ```
 
 If you are happy for your content to be used in training, which can help AI tools describe your business correctly, simply leave out the first two blocks. Either way, do not block Googlebot or OAI-SearchBot unless you want to vanish from those search tools.
+
+<figure class="ph"><img src="/images/articles/block-ai-crawlers-robots-txt-1.jpg" alt="Code editor showing a robots.txt file that blocks GPTBot and Google-Extended, allows all other crawlers and lists a sitemap." width="1600" height="900" loading="lazy" decoding="async"><figcaption>The robots.txt example from this article</figcaption></figure>
 
 ## Which choice suits which site
 

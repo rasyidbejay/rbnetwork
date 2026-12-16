@@ -5,6 +5,9 @@ topic: web-development
 type: guide
 pubDate: 2026-12-30T01:00:00.000Z
 draft: true
+cover: /images/articles/block-ai-crawlers-robots-txt.jpg
+coverAlt: Komputer riba dengan editor kod gelap terbuka, cawan kopi dan buku nota di atas meja.
+coverCredit: Daniil Komov di Pexels
 summary:
   - Kebanyakan laman perniagaan patut membenarkan perangkak carian supaya Google dan carian ChatGPT boleh memaparkannya. Perangkak latihan ialah pilihan yang berasingan.
   - OpenAI menyatakan tetapan OAI-SearchBot (carian) dan GPTBot (latihan) adalah berasingan. Menyekat GPTBot tidak mengeluarkan anda daripada carian ChatGPT.
@@ -87,6 +90,8 @@ Sitemap: https://www.example.com.my/sitemap.xml
 ```
 
 Jika anda tidak kisah kandungan anda digunakan untuk latihan, yang boleh membantu alat AI menerangkan perniagaan anda dengan betul, buang sahaja dua blok pertama. Walau apa pun pilihan anda, jangan sekat Googlebot atau OAI-SearchBot melainkan anda mahu hilang daripada alat carian itu.
+
+<figure class="ph"><img src="/images/articles/block-ai-crawlers-robots-txt-1.jpg" alt="Editor kod memaparkan fail robots.txt yang menyekat GPTBot dan Google-Extended, membenarkan perangkak lain dan menyenaraikan peta laman." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Contoh robots.txt daripada artikel ini</figcaption></figure>
 
 ## Pilihan mana sesuai untuk laman anda
 
