@@ -3,8 +3,8 @@ title: "Malay SEO: how to rank in Bahasa Malaysia searches"
 description: What it takes to rank in Malay searches and AI answers in Malaysia. How Google reads language, why machine translation falls short, and what our own data shows.
 topic: seo
 type: guide
-pubDate: 2026-12-18T01:00:00.000Z
-draft: true
+pubDate: 2026-12-19T06:50:00.000Z
+draft: false
 cover: /images/articles/malay-seo-bahasa-malaysia.jpg
 coverAlt: Laptop on a wooden table showing the Google search page, with a cup of coffee beside it.
 coverCredit: Firmbee.com on Pexels

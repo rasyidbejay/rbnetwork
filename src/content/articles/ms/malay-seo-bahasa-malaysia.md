@@ -3,8 +3,8 @@ title: "SEO bahasa Melayu: cara naik dalam carian BM"
 description: Cara naik dalam carian dan jawapan AI berbahasa Melayu di Malaysia. Cara Google membaca bahasa, kelemahan terjemahan mesin dan apa data kami sendiri tunjukkan.
 topic: seo
 type: guide
-pubDate: 2026-12-18T01:00:00.000Z
-draft: true
+pubDate: 2026-12-19T06:50:00.000Z
+draft: false
 cover: /images/articles/malay-seo-bahasa-malaysia.jpg
 coverAlt: Komputer riba di atas meja kayu memaparkan halaman carian Google, dengan secawan kopi di sebelahnya.
 coverCredit: Firmbee.com di Pexels
