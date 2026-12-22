@@ -3,8 +3,8 @@ title: Cara perniagaan anda disebut dalam jawapan AI
 description: Cara perniagaan di Malaysia dan Singapura disebut oleh ChatGPT, Gemini dan jawapan AI Google. Apa kata syarikat AI, dapatan ujian dan apa yang perlu dibaiki.
 topic: ai-search
 type: guide
-pubDate: 2026-12-22T01:00:00.000Z
-draft: true
+pubDate: 2026-12-22T02:03:00.000Z
+draft: false
 cover: /images/articles/ai-answers-local-business-malaysia-singapore.jpg
 coverAlt: Kaunter kafe kecil, pekerja beruniform apron menggunakan tablet sementara pelanggan memegang telefon.
 coverCredit: Tim Douglas di Pexels

@@ -3,8 +3,8 @@ title: Get your business named in AI answers in Malaysia
 description: How Malaysian and Singapore businesses get named by ChatGPT, Gemini and Google's AI answers. What the AI firms say, what tests found and what to fix first.
 topic: ai-search
 type: guide
-pubDate: 2026-12-22T01:00:00.000Z
-draft: true
+pubDate: 2026-12-22T02:03:00.000Z
+draft: false
 cover: /images/articles/ai-answers-local-business-malaysia-singapore.jpg
 coverAlt: Small cafe counter where a worker in an apron uses a tablet while a customer holds a phone.
 coverCredit: Tim Douglas on Pexels
