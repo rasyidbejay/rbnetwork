@@ -5,12 +5,19 @@ const root = document.documentElement;
 
 /* ---------- header: solid after scroll, tucks away when scrolling down ---------- */
 const hdr = $('#hdr');
+const world = $('#world');
+const bars = $$<HTMLMetaElement>('meta[name="theme-color"]').map((m) => ({ m, c: m.content }));
 let lastY = scrollY;
 function onScroll() {
   const y = scrollY;
+  const inWorld = !!world && world.getBoundingClientRect().bottom > 72;
+  if (world && inWorld !== root.classList.contains('in-world')) {
+    root.classList.toggle('in-world', inWorld);
+    bars.forEach(({ m, c }) => { m.content = inWorld ? '#05070B' : c; });
+  }
   if (hdr) {
     hdr.classList.toggle('tucked', y > lastY && y > 300);
-    hdr.classList.toggle('solid', y > 40);
+    hdr.classList.toggle('solid', y > 40 && !inWorld);
   }
   lastY = y;
 }

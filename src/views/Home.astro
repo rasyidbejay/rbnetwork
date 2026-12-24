@@ -3,7 +3,7 @@ import { SITE, type Lang } from '../config/site';
 import { UI, TOPIC_NAMES, formatDate } from '../i18n/ui';
 import { getArticles, topicCounts, articleUrl } from '../lib/articles';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Hero from '../components/Hero.astro';
+import World from '../components/World.astro';
 import Band from '../components/Band.astro';
 import FieldGuide from '../components/FieldGuide.astro';
 import TopicRows from '../components/TopicRows.astro';
@@ -25,8 +25,8 @@ const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'WebSite', name: 'rbnetwork', url: SITE.url, inLanguage: lang, description: t.lead },
 ];
 ---
-<BaseLayout lang={lang} title="rbnetwork" description={t.lead} alt={{ en: '/', ms: '/ms/' }} hreflang={{ en: '/', ms: '/ms/' }} jsonLd={jsonLd}>
-  <Hero lang={lang} />
+<BaseLayout lang={lang} title="rbnetwork" description={t.lead} alt={{ en: '/', ms: '/ms/' }} hreflang={{ en: '/', ms: '/ms/' }} jsonLd={jsonLd} darkHeader>
+  <World lang={lang} list={list} />
   <Band lang={lang} />
 
   <section class="wrap sec" id="latest" aria-labelledby="latest-h">

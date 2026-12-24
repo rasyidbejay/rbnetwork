@@ -118,6 +118,20 @@ const en = {
   footBig: 'Follow the changes before they reach your traffic.',
   rss: 'RSS feed',
   arabicLater: 'later',
+  wSeo: 'San Francisco, California. Google’s home state.',
+  wAi: 'London, home of Google DeepMind.',
+  wWeb: 'Geneva, where the web was invented at CERN.',
+  wAll: 'All {n} articles',
+  wNewest: 'Newest article',
+  wLoading: 'Loading the city',
+  wHintTouch: 'Swipe to look around, tap a building',
+  wHintMouse: 'Drag to look around, click a building',
+  wPause: 'Pause the animation',
+  wPlay: 'Play the animation',
+  wRead: 'Read the article',
+  wEndH: 'The world grows with every article',
+  wEndP: 'Each new article adds a building. Last stop, Kuala Lumpur.',
+  wCredit: 'Satellite images: NASA Visible Earth, and © ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Terrain: Mapzen Terrain Tiles on AWS. Buildings are models, drawn larger than life.',
 };
 
 type Dict = typeof en;
@@ -239,6 +253,20 @@ const ms: Dict = {
   footBig: 'Ikuti perubahan sebelum ia sampai ke trafik anda.',
   rss: 'Suapan RSS',
   arabicLater: 'akan datang',
+  wSeo: 'San Francisco, California. Negeri asal Google.',
+  wAi: 'London, tempat asal Google DeepMind.',
+  wWeb: 'Geneva, tempat web dicipta di CERN.',
+  wAll: 'Semua {n} artikel',
+  wNewest: 'Artikel terbaharu',
+  wLoading: 'Memuatkan bandar',
+  wHintTouch: 'Leret sekeliling, ketik bangunan',
+  wHintMouse: 'Seret untuk melihat sekeliling, klik bangunan',
+  wPause: 'Jeda animasi',
+  wPlay: 'Mainkan animasi',
+  wRead: 'Baca artikel',
+  wEndH: 'Dunia ini berkembang dengan setiap artikel',
+  wEndP: 'Setiap artikel baharu menambah sebuah bangunan. Hentian terakhir, Kuala Lumpur.',
+  wCredit: 'Imej satelit: NASA Visible Earth, dan © ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Rupa bumi: Mapzen Terrain Tiles di AWS. Bangunan ialah model, dilukis lebih besar daripada saiz sebenar.',
 };
 
 export const UI: Record<Lang, Dict> = { en, ms };

@@ -1,0 +1,64 @@
+---
+/**
+ * The 3D opening of the home page: a satellite Earth, then one city per topic.
+ * Every article link below is also a building. The scene lives in src/scripts/world/.
+ * Without 3D the text, links and still picture remain.
+ */
+import { TOPICS, type Lang, type Topic } from '../config/site';
+import { UI, TOPIC_NAMES, formatDate, localePath } from '../i18n/ui';
+import { articleUrl, type Article } from '../lib/articles';
+interface Props { lang: Lang; list: Article[] }
+const { lang, list } = Astro.props;
+const t = UI[lang];
+const PLACE: Record<Topic, string> = { seo: t.wSeo, 'ai-search': t.wAi, 'web-development': t.wWeb };
+const words = (a: Article) => (a.body ?? '').split(/\s+/).filter(Boolean).length;
+---
+<section class="world" id="world" aria-label={t.heroLabel} data-newest={t.wNewest} data-pause={t.wPause} data-play={t.wPlay}>
+  <div class="w-stage">
+    <picture aria-hidden="true"><source media="(max-width: 800px)" srcset="/world/v1/poster-phone.webp" /><img class="w-poster" src="/world/v1/poster.webp" alt="" width="1600" height="900" fetchpriority="high" /></picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="w-shade"></div>
+    <div class="w-labels" aria-hidden="true"></div>
+    <p class="w-hint" aria-hidden="true"><span class="touch">{t.wHintTouch}</span><span class="mouse">{t.wHintMouse}</span></p>
+    <p class="w-load" hidden><i></i>{t.wLoading}</p>
+    <button class="w-pause" type="button" aria-label={t.wPause}><svg viewBox="0 0 14 14" aria-hidden="true"><path class="pa" d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z" /><path class="pl" d="M3 1.5v11l9-5.5z" /></svg></button>
+    <div class="w-card" hidden><img alt="" hidden /><button type="button" aria-label={t.close}>×</button><div><p></p><h3></h3><a href={localePath(lang, '/')}>{t.wRead}</a></div></div>
+  </div>
+  <div class="w-text">
+    <div class="w-sec w-home"><div class="w-col">
+      <h1 aria-label={t.heroLabel}><span aria-hidden="true">{t.heroA}<br />{t.heroB}<br /><span class="out">{t.heroC}</span><i></i></span></h1>
+      <p class="w-lead">{t.lead}</p>
+      <nav class="w-chips" aria-label={t.topics}>{TOPICS.map((k) => <a href={`#w-${k}`}>{TOPIC_NAMES[lang][k]}</a>)}</nav>
+    </div></div>
+    {TOPICS.map((k) => {
+      const own = list.filter((a) => a.data.topic === k);
+      return (
+        <div class="w-sec w-topic" id={`w-${k}`} data-topic={k} data-name={TOPIC_NAMES[lang][k]}><div class="w-col">
+          <h2>{TOPIC_NAMES[lang][k]}</h2>
+          <p class="w-lead">{PLACE[k]}</p>
+          <ul class="w-row">
+            {own.slice(0, 24).map((a) => (
+              <li data-w={words(a)} data-t={a.data.title} data-d={formatDate(lang, a.data.pubDate)} data-img={a.data.cover} data-new={a === list[0] ? '' : undefined}>
+                <a href={articleUrl(a)}><small>{formatDate(lang, a.data.pubDate)}</small>{a.data.title}</a>
+              </li>
+            ))}
+            <li class="all"><a href={localePath(lang, `/${k}/`)}>{t.wAll.replace('{n}', String(own.length))}<span aria-hidden="true"> →</span></a></li>
+          </ul>
+        </div></div>
+      );
+    })}
+    <div class="w-sec w-end"><div class="w-col">
+      <h2>{t.wEndH}</h2>
+      <p class="w-lead">{t.wEndP}</p>
+      <p class="w-credit">{t.wCredit}</p>
+    </div></div>
+  </div>
+</section>
+<script>
+  // The page is readable at once; the 3D code and images follow. Skipped when the visitor asks to save data.
+  const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+  const start = () => import('../scripts/world/main.js').catch(() => { /* the still picture stays */ });
+  if (saveData) document.querySelector<HTMLElement>('.w-pause')!.hidden = true;
+  else if (document.readyState === 'complete') start();
+  else addEventListener('load', start, { once: true });
+</script>
