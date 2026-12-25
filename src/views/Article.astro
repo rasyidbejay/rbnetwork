@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import { SITE, type Lang } from '../config/site';
 import { UI, TOPIC_NAMES, TYPE_NAMES, localePath, formatDate } from '../i18n/ui';
 import { getArticles, articleUrl, translationUrl, readingMinutes, type Article } from '../lib/articles';
+import { organizationRef } from '../lib/schema';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StoryCard from '../components/StoryCard.astro';
 import Plate from '../components/Plate.astro';
@@ -40,8 +41,8 @@ const jsonLd = [
     mainEntityOfPage: new URL(self, SITE.url).href,
     image: new URL(d.cover ?? SITE.defaultOg, SITE.url).href,
     articleSection: topicName,
-    author: { '@type': 'Organization', name: 'rbnetwork', url: SITE.url },
-    publisher: { '@type': 'Organization', name: 'rbnetwork', logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png` } },
+    author: organizationRef(),
+    publisher: { ...organizationRef(), logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png` } },
   },
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',

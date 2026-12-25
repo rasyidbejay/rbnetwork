@@ -6,6 +6,13 @@ export const SITE = {
   perPage: 10,
   // Paste the ID from your Formspree form (the part after formspree.io/f/).
   formspreeId: 'xjygjlzn',
+  // The person who runs rbnetwork. Shown on the About page and in Organization schema.
+  founder: {
+    name: 'Mohammad Rashid',
+    jobTitle: 'Web developer and SEO specialist',
+    location: 'Kuala Lumpur, Malaysia',
+    sameAs: ['https://www.linkedin.com/in/rasyidbejay/', 'https://github.com/rasyidbejay'],
+  },
 };
 
 export const LANGS = ['en', 'ms'] as const;
