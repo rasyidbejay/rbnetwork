@@ -3,8 +3,8 @@ title: Senarai semak PDPA untuk laman web perniagaan
 description: Apa maksud PDPA Malaysia dan Singapura untuk laman web perniagaan. Notis privasi, kuki, borang hubungan, peraturan kebocoran data dan perubahan 2025.
 topic: web-development
 type: guide
-pubDate: 2026-12-26T01:00:00.000Z
-draft: true
+pubDate: 2026-12-26T10:49:00.000Z
+draft: false
 cover: /images/articles/pdpa-website-checklist-malaysia-singapore.jpg
 coverAlt: Komputer riba di depan dinding kosong memaparkan borang pembayaran yang meminta nama, e-mel dan telefon.
 coverCredit: Pavel Danilyuk di Pexels

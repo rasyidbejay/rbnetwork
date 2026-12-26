@@ -3,8 +3,8 @@ title: PDPA website checklist for Malaysia and Singapore
 description: What Malaysia's and Singapore's PDPA mean for a business website. Privacy notices, cookies, forms, breach rules and Malaysia's 2025 changes, in plain words.
 topic: web-development
 type: guide
-pubDate: 2026-12-26T01:00:00.000Z
-draft: true
+pubDate: 2026-12-26T10:49:00.000Z
+draft: false
 cover: /images/articles/pdpa-website-checklist-malaysia-singapore.jpg
 coverAlt: Laptop against a plain wall showing a checkout form that asks for name, email and phone.
 coverCredit: Pavel Danilyuk on Pexels
