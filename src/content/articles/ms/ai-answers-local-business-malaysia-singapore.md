@@ -7,7 +7,6 @@ pubDate: 2026-12-22T02:03:00.000Z
 draft: false
 cover: /images/articles/ai-answers-local-business-malaysia-singapore.jpg
 coverAlt: Kaunter kafe kecil, pekerja beruniform apron menggunakan tablet sementara pelanggan memegang telefon.
-coverCredit: Tim Douglas di Pexels
 summary:
   - Hampir separuh pengguna internet Malaysia menggunakan ChatGPT dalam sebulan lalu, menurut laporan Digital 2026. OpenAI menyatakan pengguna mingguan ChatGPT di Singapura meningkat lebih 50% pada 2026.
   - Google menyatakan halaman perlu diindeks dan layak dipaparkan dengan snippet biasa untuk muncul sebagai pautan dalam AI Overviews atau AI Mode. Tiada fail atau penanda khas AI diperlukan.

@@ -7,7 +7,6 @@ pubDate: 2026-12-19T06:50:00.000Z
 draft: false
 cover: /images/articles/malay-seo-bahasa-malaysia.jpg
 coverAlt: Komputer riba di atas meja kayu memaparkan halaman carian Google, dengan secawan kopi di sebelahnya.
-coverCredit: Firmbee.com di Pexels
 summary:
   - Google menentukan bahasa sesuatu halaman melalui teks yang kelihatan, bukan atribut lang atau URL, menurut dokumentasinya yang dikemas kini pada 7 Disember 2026.
   - AI Overviews menyokong bahasa Melayu sejak Mei 2025 dan AI Mode sejak Oktober 2025. Halaman BM boleh dipetik dalam jawapan AI Google.

@@ -7,7 +7,6 @@ pubDate: 2026-12-26T10:49:00.000Z
 draft: false
 cover: /images/articles/pdpa-website-checklist-malaysia-singapore.jpg
 coverAlt: Laptop against a plain wall showing a checkout form that asks for name, email and phone.
-coverCredit: Pavel Danilyuk on Pexels
 summary:
   - Malaysia's PDPA says a privacy notice must be in both Malay and English. Many business websites only have an English one.
   - Malaysia's amended PDPA raised the top fine to RM1 million and, from 1 June 2025, added data protection officers, breach notification and data portability.

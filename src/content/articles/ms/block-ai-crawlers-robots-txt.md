@@ -7,7 +7,6 @@ pubDate: 2026-12-30T01:00:00.000Z
 draft: true
 cover: /images/articles/block-ai-crawlers-robots-txt.jpg
 coverAlt: Komputer riba dengan editor kod gelap terbuka, cawan kopi dan buku nota di atas meja.
-coverCredit: Daniil Komov di Pexels
 summary:
   - Kebanyakan laman perniagaan patut membenarkan perangkak carian supaya Google dan carian ChatGPT boleh memaparkannya. Perangkak latihan ialah pilihan yang berasingan.
   - OpenAI menyatakan tetapan OAI-SearchBot (carian) dan GPTBot (latihan) adalah berasingan. Menyekat GPTBot tidak mengeluarkan anda daripada carian ChatGPT.

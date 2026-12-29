@@ -7,7 +7,6 @@ pubDate: 2026-12-26T10:49:00.000Z
 draft: false
 cover: /images/articles/pdpa-website-checklist-malaysia-singapore.jpg
 coverAlt: Komputer riba di depan dinding kosong memaparkan borang pembayaran yang meminta nama, e-mel dan telefon.
-coverCredit: Pavel Danilyuk di Pexels
 summary:
   - PDPA Malaysia menetapkan notis privasi mesti dalam bahasa Melayu dan bahasa Inggeris. Banyak laman web perniagaan hanya ada versi Inggeris.
   - PDPA Malaysia yang dipinda menaikkan denda maksimum kepada RM1 juta dan, mulai 1 Jun 2025, memperkenalkan pegawai perlindungan data, notifikasi kebocoran data dan hak kemudahalihan data.

@@ -7,7 +7,6 @@ pubDate: 2026-12-19T06:50:00.000Z
 draft: false
 cover: /images/articles/malay-seo-bahasa-malaysia.jpg
 coverAlt: Laptop on a wooden table showing the Google search page, with a cup of coffee beside it.
-coverCredit: Firmbee.com on Pexels
 summary:
   - Google works out a page's language from its visible text, not from the lang attribute or the URL, according to its own documentation updated on 7 December 2026.
   - AI Overviews added Malay in May 2025 and AI Mode added it in October 2025, so Malay pages can be cited in Google's AI answers.

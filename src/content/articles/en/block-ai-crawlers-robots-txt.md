@@ -7,7 +7,6 @@ pubDate: 2026-12-30T01:00:00.000Z
 draft: true
 cover: /images/articles/block-ai-crawlers-robots-txt.jpg
 coverAlt: Laptop with a dark code editor open, a coffee mug and a notebook on the desk.
-coverCredit: Daniil Komov on Pexels
 summary:
   - Most business sites should let search crawlers in, so Google and ChatGPT search can show them. Training crawlers are a separate choice.
   - OpenAI says its OAI-SearchBot (search) and GPTBot (training) settings are independent. Blocking GPTBot does not remove you from ChatGPT search.
