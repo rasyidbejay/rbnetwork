@@ -3,8 +3,8 @@ title: Perlukah anda sekat perangkak AI di laman web?
 description: Perangkak AI mana yang patut dibenarkan atau disekat dalam robots.txt, kesan menyekat GPTBot atau Google-Extended, dan pilihan keluar AI Search Console.
 topic: web-development
 type: guide
-pubDate: 2026-12-30T01:00:00.000Z
-draft: true
+pubDate: 2026-12-31T13:46:00.000Z
+draft: false
 cover: /images/articles/block-ai-crawlers-robots-txt.jpg
 coverAlt: Komputer riba dengan editor kod gelap terbuka, cawan kopi dan buku nota di atas meja.
 summary:

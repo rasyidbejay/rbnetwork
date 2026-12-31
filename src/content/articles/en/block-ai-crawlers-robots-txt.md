@@ -3,8 +3,8 @@ title: Should you block AI crawlers on your website?
 description: Which AI crawlers to allow or block in robots.txt, what blocking GPTBot or Google-Extended changes, and how Google's AI opt-out in Search Console works.
 topic: web-development
 type: guide
-pubDate: 2026-12-30T01:00:00.000Z
-draft: true
+pubDate: 2026-12-31T13:46:00.000Z
+draft: false
 cover: /images/articles/block-ai-crawlers-robots-txt.jpg
 coverAlt: Laptop with a dark code editor open, a coffee mug and a notebook on the desk.
 summary:
