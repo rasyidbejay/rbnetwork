@@ -1,6 +1,6 @@
 ---
-title: Halaman Facebook Answers dalam Google, fakta dan pendapat
-description: Halaman Facebook Answers tulisan AI dilaporkan diindeks sehingga berjuta-juta. Kami asingkan fakta daripada pendapat dan gunakan ujian spam Google sendiri.
+title: Apa itu Facebook Answers? Halaman AI Meta dalam Google
+description: Facebook Answers (fb-answers) ialah direktori halaman topik tulisan AI milik Meta yang kini muncul dalam Google. Apa halaman ini dan kata dasar spam Google.
 topic: seo
 type: analysis
 pubDate: 2026-11-06T21:50:00.000Z

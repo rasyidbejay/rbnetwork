@@ -1,6 +1,6 @@
 ---
-title: Facebook Answers pages in Google, fact and opinion
-description: Meta's AI-written Facebook Answers pages are reportedly indexed by the million. We separate what is documented from opinion and apply Google's own spam test.
+title: What is Facebook Answers? Meta's AI pages in Google
+description: Facebook Answers (fb-answers) is Meta's directory of AI-written topic pages, now showing up in Google. What the pages are and what Google's spam rules say.
 topic: seo
 type: analysis
 pubDate: 2026-11-06T21:50:00.000Z
