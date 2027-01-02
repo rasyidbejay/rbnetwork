@@ -7,7 +7,6 @@ pubDate: 2026-10-26T03:05:00.000Z
 draft: false
 cover: /images/articles/chatgpt-ads-malaysia-singapore.jpg
 coverAlt: Siluet papan iklan tepi jalan dan penyokongnya pada langit petang jingga dan kelabu.
-coverCredit: Leo_Visions di Unsplash
 summary:
   - OpenAI berkata pada 23 September 2026 bahawa ChatGPT Ads akan mula dilancarkan di Malaysia, Singapura dan lima pasaran lain, dan pada 21 Oktober ia mengira 89 negara kesemuanya.
   - Iklan hanya dipaparkan kepada pengguna pelan Free dan Go. OpenAI berkata iklan dilabelkan, diasingkan daripada jawapan dan tidak mempengaruhi apa yang ChatGPT katakan.

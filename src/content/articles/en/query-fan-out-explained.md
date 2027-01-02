@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/query-fan-out-explained.jpg
 coverAlt: Hands typing on a laptop keyboard
-coverCredit: Kampus Production on Pexels
 summary:
   - Query fan-out means one question is split into several related searches that run at once, and the results are combined into one AI answer.
   - Google's documentation says AI Overviews and AI Mode "may use" it. It gives no number of sub-searches and does not list them.

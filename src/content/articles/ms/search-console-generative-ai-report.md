@@ -7,7 +7,6 @@ pubDate: 2026-10-25T09:00:00.000Z
 draft: false
 cover: /images/articles/search-console-generative-ai-report.jpg
 coverAlt: Gambar dekat papan pemuka analitik pada skrin komputer riba, dengan jubin untuk kadar klik lalu, kos setiap penukaran dan skor kualiti
-coverCredit: Stephen Dawson di Unsplash
 summary:
   - Google mengumumkan laporan prestasi AI generatif pada 3 Jun 2026 dan berkata laporan itu sampai kepada semua tapak web di seluruh dunia pada 31 Ogos.
   - Ia meliputi AI Overviews dan AI Mode, dan satu-satunya metriknya ialah tera. Ia tidak menunjukkan klik, kadar klik lalu atau kedudukan.

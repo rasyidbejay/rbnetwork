@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/ai-visibility-tools-guide.jpg
 coverAlt: Close-up of a laptop screen showing a web analytics dashboard with a page views chart
-coverCredit: Atlantic Ambience on Pexels
 summary:
   - AI visibility tools run a set of prompts on AI platforms and count how often your brand is named (a mention) or linked (a citation).
   - A SparkToro and Gumshoe.ai study of 2,961 runs found the same brand list came back less than 1% of the time, so one answer, or one "rank", proves little.

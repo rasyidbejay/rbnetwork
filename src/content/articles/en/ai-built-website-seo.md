@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/ai-built-website-seo.jpg
 coverAlt: A spiral notebook with hand-drawn website wireframes, a pen and a phone on a wooden table.
-coverCredit: picjumbo.com on Pexels
 summary:
   - Many AI builders produce a page whose first HTML is an empty shell, and JavaScript fills in the text. Google can render that, but later and with more ways to go wrong.
   - Google's JavaScript SEO guide advises server-side or pre-rendering, unique titles, real links, one URL per page and real 404 status codes.

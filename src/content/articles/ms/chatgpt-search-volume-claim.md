@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/chatgpt-search-volume-claim.jpg
 coverAlt: Tangan menaip pada papan kekunci komputer riba bercahaya di dalam bilik gelap.
-coverCredit: Abdelrahman Ahmed di Pexels
 summary:
   - Dalam temu bual yang disiarkan pada 3 November 2026, Adam Fry dari OpenAI berkata jumlah pertanyaan seakan carian (search-like queries) di ChatGPT kira-kira satu perlima daripada Google.
   - OpenAI belum menerbitkan cara ia mengira satu carian. Search Engine Land melaporkan ia belum menerangkan perbandingan itu, dan Google belum mengesahkan atau menafikannya.

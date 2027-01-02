@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/facebook-answers-ai-pages-google.jpg
 coverAlt: Gambar dekat sebelah tangan mengetuk skrin telefon yang dipegang oleh tangan sebelah lagi.
-coverCredit: Towfiqu barbhuiya di Pexels
 summary:
   - Halaman Facebook Answers tulisan AI di bawah facebook.com/fb-answers/ dilaporkan diindeks Google, dengan Glenn Gabe menyebut kira-kira 6 juta URL.
   - Melabelkannya sebagai penyalahgunaan kandungan berskala (scaled content abuse) ialah pendapat Glenn Gabe. Dalam liputan yang kami baca, Google belum mengulas.

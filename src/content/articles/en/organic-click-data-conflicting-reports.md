@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/organic-click-data-conflicting-reports.jpg
 coverAlt: A laptop on a white desk showing line charts, beside a desk lamp and an open notebook.
-coverCredit: Nataliya Vaitkevich on Pexels
 summary:
   - Semrush reported US desktop organic click share rising to 46.11% in September 2026. SEOcrawl AI reports Google organic clicks down 15% year on year across 16,661 sites.
   - The studies count different things. One counts the share of searches that end in an organic click, one counts clicks to a fixed set of sites, and others count click-through rate on chosen queries.

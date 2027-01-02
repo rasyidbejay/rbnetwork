@@ -7,7 +7,6 @@ pubDate: 2026-10-25T09:00:00.000Z
 draft: false
 cover: /images/articles/search-console-generative-ai-report.jpg
 coverAlt: A close-up of an analytics dashboard on a laptop screen, with tiles for click-through rate, cost per conversion and quality score
-coverCredit: Stephen Dawson on Unsplash
 summary:
   - Google announced the generative AI performance report on 3 June 2026 and says it reached all websites worldwide on 31 August.
   - It covers AI Overviews and AI Mode, and its only metric is impressions. It shows no clicks, click-through rate or position.

@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/http-4xx-status-google-search.jpg
 coverAlt: Rows of blue and white fibre optic patch cables plugged into a network panel.
-coverCredit: Brett Sayles on Pexels
 summary:
   - Google's documentation says URLs returning 4xx errors, apart from 429, are treated as not existing, and those already indexed are removed from the index.
   - Gary Illyes said VLC's site, which served a 418 status, was temporarily protected from dropping out because it is an important page. It lost its snippet and favicon.

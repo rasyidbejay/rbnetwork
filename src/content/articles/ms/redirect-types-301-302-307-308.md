@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/redirect-types-301-302-307-308.jpg
 coverAlt: Pandangan udara persimpangan jalan berbilang aras dengan jalan bersilang membentuk X.
-coverCredit: Deva Darshan di Pexels
 summary:
   - Gunakan 301 atau 308 apabila perpindahan kekal, dan 302 atau 307 apabila sementara. Dokumentasi Google melayan 308 seperti 301 dan 307 seperti 302.
   - Ubah hala kekal memberitahu Google bahawa sasaran patut menjadi URL kanonik. Ubah hala sementara tidak, walaupun sasaran masih boleh diindeks.

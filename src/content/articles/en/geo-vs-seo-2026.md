@@ -7,7 +7,6 @@ pubDate: 2026-10-25T09:30:00.000Z
 draft: false
 cover: /images/articles/geo-vs-seo-2026.jpg
 coverAlt: A laptop on a wooden desk in low light, its screen showing an AI search box that asks "What can I help with?"
-coverCredit: Aerps.com on Unsplash
 summary:
   - Google's guide, last updated in July 2026, says optimising for AI features in Google Search is still SEO, because those features draw on its core ranking systems.
   - The same guide says llms.txt files, content chunking, rewriting for AI and special markup are not needed for Google Search.

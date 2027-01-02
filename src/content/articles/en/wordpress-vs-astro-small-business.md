@@ -7,7 +7,6 @@ pubDate: 2026-12-13T08:36:00.000Z
 draft: false
 cover: /images/articles/wordpress-vs-astro-small-business.jpg
 coverAlt: Spanners hung in order of size on a teal pegboard, with a red-handled wire brush below.
-coverCredit: Ayub Abdul Rahman on Pexels
 summary:
   - WordPress runs 37.7% of all websites, according to W3Techs on 11 December 2026. Astro is a newer framework that builds plain pages before anyone visits.
   - One Malaysian agency's published price list puts a five-page business site at RM3,000 to build, before hosting, domain and upkeep.

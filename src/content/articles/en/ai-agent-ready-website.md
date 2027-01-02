@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/ai-agent-ready-website.jpg
 coverAlt: A white robotic hand holding a small white cup filled with black keyboard keys, seen from above.
-coverCredit: Tara Winstead on Pexels
 summary:
   - Google's web.dev guide says AI browser agents read a site through screenshots, the HTML and the accessibility tree, and that the same work also helps human visitors.
   - The basics that help most are real buttons and links, labelled form fields, no invisible overlays and a stable layout.

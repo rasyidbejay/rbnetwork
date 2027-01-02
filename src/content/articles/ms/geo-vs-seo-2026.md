@@ -7,7 +7,6 @@ pubDate: 2026-10-25T09:30:00.000Z
 draft: false
 cover: /images/articles/geo-vs-seo-2026.jpg
 coverAlt: Komputer riba di atas meja kayu dalam cahaya malap, skrinnya memaparkan kotak carian AI yang bertanya "What can I help with?"
-coverCredit: Aerps.com di Unsplash
 summary:
   - Panduan Google, yang dikemas kini pada Julai 2026, menyatakan pengoptimuman untuk ciri AI dalam Google Search masih SEO, kerana ciri itu bergantung pada sistem kedudukan teras Google.
   - Panduan yang sama menyatakan fail llms.txt, pemecahan kandungan, penulisan semula untuk AI dan markup khas tidak diperlukan untuk Google Search.

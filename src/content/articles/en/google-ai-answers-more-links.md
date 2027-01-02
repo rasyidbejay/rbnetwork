@@ -7,7 +7,6 @@ pubDate: 2026-10-26T03:00:00.000Z
 draft: false
 cover: /images/articles/google-ai-answers-more-links.jpg
 coverAlt: A wooden footpath signpost with two arrows on a grassy clifftop above a calm sea, with two ships in the distance.
-coverCredit: Antonio Feregrino on Unsplash
 summary:
   - On 15 October 2026 Google announced five changes to AI Mode and AI Overviews that are meant to send more people to websites.
   - Google calls two of them tests, a top section for official pages and clickable creator names on video results. Inline links shown higher and timely article carousels are rolling out.

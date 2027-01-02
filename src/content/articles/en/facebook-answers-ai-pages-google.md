@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/facebook-answers-ai-pages-google.jpg
 coverAlt: Close-up of one hand tapping the screen of a phone held in the other hand.
-coverCredit: Towfiqu barbhuiya on Pexels
 summary:
   - AI-written Facebook Answers pages under facebook.com/fb-answers/ are reportedly indexed by Google, with Glenn Gabe citing about 6 million URLs.
   - Calling them scaled content abuse is Glenn Gabe's judgement. In the coverage we read, Google has not commented.

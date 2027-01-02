@@ -7,7 +7,6 @@ pubDate: 2026-10-26T03:05:00.000Z
 draft: false
 cover: /images/articles/chatgpt-ads-malaysia-singapore.jpg
 coverAlt: The silhouette of a roadside billboard and its supports against an orange and grey evening sky.
-coverCredit: Leo_Visions on Unsplash
 summary:
   - OpenAI said on 23 September 2026 that ChatGPT Ads would begin rolling out in Malaysia, Singapore and five other markets, and on 21 October it counted 89 countries in total.
   - Ads show only to people on the Free and Go plans. OpenAI says they are labelled, kept separate from answers and do not influence what ChatGPT says.

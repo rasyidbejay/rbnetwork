@@ -7,7 +7,6 @@ pubDate: 2026-10-26T03:00:00.000Z
 draft: false
 cover: /images/articles/google-ai-answers-more-links.jpg
 coverAlt: Papan tanda laluan kayu dengan dua anak panah di puncak tebing berumput menghadap laut yang tenang, dengan dua kapal di kejauhan.
-coverCredit: Antonio Feregrino di Unsplash
 summary:
   - Pada 15 Oktober 2026 Google mengumumkan lima perubahan pada AI Mode dan AI Overviews yang bertujuan menghantar lebih ramai orang ke laman web.
   - Google menyebut dua daripadanya ujian, iaitu bahagian atas untuk halaman rasmi dan nama pencipta yang boleh diklik pada hasil video. Pautan sebaris yang dipaparkan lebih tinggi dan karusel artikel terkini sedang dilancarkan.

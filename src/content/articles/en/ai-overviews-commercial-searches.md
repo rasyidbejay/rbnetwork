@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/ai-overviews-commercial-searches.jpg
 coverAlt: A miniature metal shopping cart with blue handles standing on a laptop keyboard.
-coverCredit: SiljeAO on Pexels
 summary:
   - Semrush tracked 400 US commercial keywords for a year. AI Overviews appeared on about 88% of them in August 2026, up from about 46% in September 2025.
   - Review searches and ecommerce keywords saw the biggest jumps. The panel is small, US only and desktop only, so it does not describe Malaysia.

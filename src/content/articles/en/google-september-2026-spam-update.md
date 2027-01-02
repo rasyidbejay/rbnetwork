@@ -7,7 +7,6 @@ pubDate: 2026-10-23T01:00:00.000Z
 draft: false
 cover: /images/articles/google-september-2026-spam-update.jpg
 coverAlt: A screen showing a Google Search Console performance report with total clicks, impressions, average CTR and a line chart
-coverCredit: Justin Morgan on Unsplash
 summary:
   - Google released its fourth spam update of 2026 on 24 September and marked it complete on 8 October, about 13 days and 16 hours later, the longest this year.
   - It applies globally and to all languages, so Malay is included, but Google has not said what it targets and no source names Malaysia.

@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/ai-built-website-seo.jpg
 coverAlt: Buku nota berpilin dengan lakaran wireframe tapak web, sebatang pen dan telefon di atas meja kayu.
-coverCredit: picjumbo.com di Pexels
 summary:
   - Ramai pembina AI menghasilkan halaman yang HTML pertamanya ialah cangkerang kosong, dan JavaScript mengisi teksnya. Google boleh memaparkannya, tetapi lebih lewat dan dengan lebih banyak ruang untuk masalah.
   - Panduan JavaScript SEO Google menasihatkan rendering sebelah pelayan atau pra-render, tajuk unik, pautan sebenar, satu URL setiap halaman dan kod status 404 sebenar.

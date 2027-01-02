@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/ai-visibility-tools-guide.jpg
 coverAlt: Gambar dekat skrin komputer riba yang memaparkan papan pemuka analitik web dengan carta paparan halaman
-coverCredit: Atlantic Ambience di Pexels
 summary:
   - Alat keterlihatan AI menjalankan satu set prompt pada platform AI dan mengira kekerapan jenama anda disebut (sebutan) atau dipautkan (petikan).
   - Kajian SparkToro dan Gumshoe.ai terhadap 2,961 larian mendapati senarai jenama yang sama muncul kurang daripada 1% masa, jadi satu jawapan, atau satu "kedudukan", tidak membuktikan banyak.

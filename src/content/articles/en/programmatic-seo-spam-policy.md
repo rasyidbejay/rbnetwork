@@ -7,7 +7,6 @@ pubDate: 2026-12-12T05:55:00.000Z
 draft: false
 cover: /images/articles/programmatic-seo-spam-policy.jpg
 coverAlt: Close-up of typewriter typebars in black and white, each one shaped the same.
-coverCredit: Dariusz Maksimik on Pexels
 summary:
   - Google's spam policies do not mention programmatic SEO. They judge why pages were made and what they give readers, not whether a template or AI produced them.
   - Scaled content abuse, added on 5 March 2024, covers many low-value pages made mainly to manipulate rankings, whether made by automation, people or both.

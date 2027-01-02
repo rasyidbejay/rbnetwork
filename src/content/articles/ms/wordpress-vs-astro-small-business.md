@@ -7,7 +7,6 @@ pubDate: 2026-12-13T08:36:00.000Z
 draft: false
 cover: /images/articles/wordpress-vs-astro-small-business.jpg
 coverAlt: Sepana disusun ikut saiz pada papan berlubang hijau kebiruan, dengan berus dawai bertangkai merah di bawah.
-coverCredit: Ayub Abdul Rahman di Pexels
 summary:
   - WordPress menjanakan 37.7% daripada semua tapak web, menurut W3Techs pada 11 Disember 2026. Astro pula rangka kerja yang lebih baharu dan menghasilkan halaman biasa sebelum ada pelawat.
   - Senarai harga terbitan sebuah agensi Malaysia meletakkan kos membina tapak web perniagaan lima halaman pada RM3,000, belum termasuk hosting, domain dan penyelenggaraan.

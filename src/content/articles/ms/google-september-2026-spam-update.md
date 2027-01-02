@@ -7,7 +7,6 @@ pubDate: 2026-10-23T01:00:00.000Z
 draft: false
 cover: /images/articles/google-september-2026-spam-update.jpg
 coverAlt: Skrin yang memaparkan laporan prestasi Google Search Console dengan jumlah klik, tera, CTR purata dan carta garis
-coverCredit: Justin Morgan di Unsplash
 summary:
   - Google melancarkan kemas kini spam keempat pada 2026 pada 24 September dan menandakannya selesai pada 8 Oktober, kira-kira 13 hari 16 jam kemudian, yang terpanjang tahun ini.
   - Ia terpakai di seluruh dunia dan untuk semua bahasa, jadi bahasa Melayu termasuk, tetapi Google tidak menyatakan sasarannya dan tiada sumber yang menyebut Malaysia.

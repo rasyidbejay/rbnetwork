@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/is-seo-interest-falling.jpg
 coverAlt: A hand holding a pen over a printed report with charts
-coverCredit: Kindel Media on Pexels
 summary:
   - Rankability's report of 15 June 2026 says demand for SEO-related search terms fell about 30% in a year, from a peak in mid-2025. It uses Google Keyword Planner data.
   - That measures how often people search for SEO terms. It does not measure traffic, clicks or whether businesses still need SEO.

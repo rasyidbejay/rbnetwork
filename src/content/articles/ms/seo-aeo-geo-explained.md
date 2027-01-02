@@ -7,7 +7,6 @@ pubDate: 2026-10-26T03:10:00.000Z
 draft: false
 cover: /images/articles/seo-aeo-geo-explained.jpg
 coverAlt: Lakaran reka bentuk bangunan dan pen berselerak di atas meja kayu.
-coverCredit: Marvin Meyer di Unsplash
 summary:
   - SEO membantu halaman dijumpai dan diklik, AEO membantu sesebuah halaman menjadi jawapan terus, dan GEO membantu kandungan dipetik dan diterangkan dengan tepat dalam jawapan yang ditulis AI.
   - Panduan Google tentang ciri AI generatif, dikemas kini pada 10 Julai 2026, menyatakan mengoptimumkan untuk carian AI generatif masih SEO, jadi ketiga-tiganya berkongsi satu asas.

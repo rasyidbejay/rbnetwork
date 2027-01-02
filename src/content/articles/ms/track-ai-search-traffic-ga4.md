@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/track-ai-search-traffic-ga4.jpg
 coverAlt: Tablet di atas meja kayu yang menunjukkan carta sumber trafik dan graf garis pelawat.
-coverCredit: AS Photography di Pexels
 summary:
   - GA4 boleh mengumpulkan lawatan pembantu AI dalam satu saluran. Halaman bantuan Google memberi contoh AI assistants, dan persediaannya mengambil masa kira-kira sepuluh minit.
   - Saluran baharu mesti berada di atas Referral dalam susunan saluran, kerana GA4 meletakkan setiap lawatan dalam saluran pertama yang sepadan.

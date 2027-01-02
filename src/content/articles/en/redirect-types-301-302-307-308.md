@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/redirect-types-301-302-307-308.jpg
 coverAlt: Aerial view of a multi-level road interchange with roads crossing in an X.
-coverCredit: Deva Darshan on Pexels
 summary:
   - Use a 301 or 308 when a move is permanent and a 302 or 307 when it is temporary. Google's documentation treats 308 like 301 and 307 like 302.
   - Permanent redirects tell Google the target should be the canonical URL. Temporary ones do not, though the target can still be indexed.

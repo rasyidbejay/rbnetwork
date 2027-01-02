@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/google-ads-ai-mode-malaysia-singapore.jpg
 coverAlt: Garis langit Kuala Lumpur waktu senja dengan Menara KL menjulang di atas bumbung bangunan.
-coverCredit: Mytho Digital di Pexels
 summary:
   - Google mengumumkan pada 28 Oktober 2026 bahawa iklan dalam AI Mode sedang diperluas ke sepuluh negara lagi, termasuk Malaysia dan Singapura.
   - Halaman bantuan Google, seperti yang dibaca PPC Land pada 1 November, hanya menyenaraikan bahasa Inggeris. Pengiklan tidak boleh menarik diri daripada AI Mode atau menyasarkannya secara berasingan.

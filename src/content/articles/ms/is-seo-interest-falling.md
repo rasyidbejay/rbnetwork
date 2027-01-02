@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/is-seo-interest-falling.jpg
 coverAlt: Tangan memegang pen di atas laporan bercetak yang mempunyai carta
-coverCredit: Kindel Media di Pexels
 summary:
   - Laporan Rankability pada 15 Jun 2026 berkata permintaan bagi istilah carian berkaitan SEO jatuh kira-kira 30% dalam setahun, daripada puncak pada pertengahan 2025. Ia menggunakan data Google Keyword Planner.
   - Itu mengukur kekerapan orang mencari istilah SEO. Ia tidak mengukur trafik, klik atau sama ada perniagaan masih memerlukan SEO.

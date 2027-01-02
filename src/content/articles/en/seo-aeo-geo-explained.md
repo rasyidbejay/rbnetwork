@@ -7,7 +7,6 @@ pubDate: 2026-10-26T03:10:00.000Z
 draft: false
 cover: /images/articles/seo-aeo-geo-explained.jpg
 coverAlt: Loose sketches of building designs and pens scattered across a wooden desk.
-coverCredit: Marvin Meyer on Unsplash
 summary:
   - SEO helps pages get found and clicked, AEO helps a page become the direct answer, and GEO helps content get cited and described accurately in AI-written answers.
   - Google's guide to generative AI features, updated 10 July 2026, says optimising for generative AI search is still SEO, so the three share one foundation.

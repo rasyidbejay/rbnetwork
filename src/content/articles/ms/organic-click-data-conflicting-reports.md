@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/organic-click-data-conflicting-reports.jpg
 coverAlt: Komputer riba di atas meja putih memaparkan carta garis, di sebelah lampu meja dan buku nota terbuka.
-coverCredit: Nataliya Vaitkevich di Pexels
 summary:
   - Semrush melaporkan bahagian klik organik desktop di AS naik kepada 46.11% pada September 2026. SEOcrawl AI pula melaporkan klik organik Google turun 15% tahun ke tahun merentasi 16,661 tapak.
   - Kajian-kajian ini mengira perkara yang berbeza. Ada yang mengira bahagian carian yang berakhir dengan klik organik, ada yang mengira klik ke sekumpulan tapak tetap, dan ada yang mengira kadar klik lalu bagi kata kunci pilihan.

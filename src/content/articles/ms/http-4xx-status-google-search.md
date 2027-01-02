@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/http-4xx-status-google-search.jpg
 coverAlt: Barisan kabel tampal gentian optik biru dan putih yang dipasang pada panel rangkaian.
-coverCredit: Brett Sayles di Pexels
 summary:
   - Dokumentasi Google menyatakan URL yang memulangkan ralat 4xx, selain 429, dianggap tidak wujud, dan yang sudah diindeks akan dibuang daripada indeks.
   - Gary Illyes berkata tapak VLC, yang memaparkan status 418, dilindungi sementara daripada tercicir kerana ia halaman penting. Ia hilang snippet dan favicon.

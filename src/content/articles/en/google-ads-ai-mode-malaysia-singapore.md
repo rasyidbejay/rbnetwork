@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/google-ads-ai-mode-malaysia-singapore.jpg
 coverAlt: Kuala Lumpur skyline at dusk with the KL Tower rising above the rooftops.
-coverCredit: Mytho Digital on Pexels
 summary:
   - Google announced on 28 October 2026 that it is scaling ads in AI Mode to ten more countries, including Malaysia and Singapore.
   - Google's help page, as read by PPC Land on 1 November, lists English only. Advertisers cannot opt out of AI Mode or target it on its own.

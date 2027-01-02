@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/chatgpt-search-volume-claim.jpg
 coverAlt: Hands typing on an illuminated laptop keyboard in a dark room.
-coverCredit: Abdelrahman Ahmed on Pexels
 summary:
   - In an interview published on 3 November 2026, OpenAI's Adam Fry said ChatGPT's volume of search-like queries is roughly one fifth of Google's.
   - OpenAI has not published how it counts a search. Search Engine Land reports it has not explained the comparison, and Google has not confirmed or disputed it.

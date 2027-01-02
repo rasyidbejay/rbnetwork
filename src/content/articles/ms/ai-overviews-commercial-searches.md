@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/ai-overviews-commercial-searches.jpg
 coverAlt: Troli beli-belah logam kecil dengan pemegang biru di atas papan kekunci komputer riba.
-coverCredit: SiljeAO di Pexels
 summary:
   - Semrush menjejak 400 kata kunci komersial AS selama setahun. AI Overviews muncul pada kira-kira 88% daripadanya pada Ogos 2026, naik daripada kira-kira 46% pada September 2025.
   - Carian ulasan dan kata kunci e-dagang mencatat lonjakan terbesar. Panel itu kecil, hanya AS dan hanya desktop, jadi ia tidak menggambarkan Malaysia.

@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/ai-agent-ready-website.jpg
 coverAlt: Tangan robot putih memegang cawan putih kecil berisi kekunci papan kekunci hitam, dilihat dari atas.
-coverCredit: Tara Winstead di Pexels
 summary:
   - Panduan web.dev Google berkata ejen pelayar AI membaca sesebuah tapak melalui tangkapan skrin, HTML dan accessibility tree, dan kerja yang sama turut membantu pelawat manusia.
   - Asas yang paling membantu ialah butang dan pautan sebenar, medan borang berlabel, tiada tindanan tidak kelihatan dan susun atur yang stabil.

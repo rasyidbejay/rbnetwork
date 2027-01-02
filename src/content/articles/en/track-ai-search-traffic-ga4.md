@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/track-ai-search-traffic-ga4.jpg
 coverAlt: A tablet on a wooden desk showing a traffic sources chart and a line graph of visitors.
-coverCredit: AS Photography on Pexels
 summary:
   - GA4 can group AI assistant visits into one channel. Google's help page gives an AI assistants example, and the setup takes about ten minutes.
   - The new channel must sit above Referral in the channel order, because GA4 puts each visit in the first channel it matches.

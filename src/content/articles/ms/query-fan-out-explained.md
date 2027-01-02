@@ -8,7 +8,6 @@ updatedDate: ''
 draft: false
 cover: /images/articles/query-fan-out-explained.jpg
 coverAlt: Tangan menaip pada papan kekunci komputer riba
-coverCredit: Kampus Production di Pexels
 summary:
   - Query fan-out bermaksud satu soalan dipecahkan kepada beberapa carian berkaitan yang berjalan serentak, dan hasilnya digabungkan menjadi satu jawapan AI.
   - Dokumentasi Google berkata AI Overviews dan AI Mode "may use" (mungkin menggunakan) teknik ini. Google tidak memberi bilangan sub-carian dan tidak menyenaraikannya.

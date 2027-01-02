@@ -7,7 +7,6 @@ pubDate: 2026-12-12T05:55:00.000Z
 draft: false
 cover: /images/articles/programmatic-seo-spam-policy.jpg
 coverAlt: Lengan taip mesin taip dalam hitam putih, semuanya sama bentuk.
-coverCredit: Dariusz Maksimik di Pexels
 summary:
   - Dasar spam Google tidak menyebut SEO programatik. Google menilai tujuan halaman dibuat dan apa yang diberikannya kepada pembaca, bukan sama ada templat atau AI yang menghasilkannya.
   - Penyalahgunaan kandungan berskala, yang ditambah pada 5 Mac 2024, merangkumi banyak halaman bernilai rendah yang dibuat terutamanya untuk memanipulasi kedudukan, sama ada oleh automasi, manusia atau kedua-duanya.

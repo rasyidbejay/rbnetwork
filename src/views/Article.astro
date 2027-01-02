@@ -62,7 +62,7 @@ const jsonLd = [
   <div class="progress" id="progress" aria-hidden="true"><i></i></div>
   <article>
     <div class="a-hero">{d.cover
-      ? <><Photo src={d.cover} alt={d.coverAlt ?? ''} eager />{d.coverCredit && <span class="tag cap">{t.photoBy}: {d.coverCredit}</span>}</>
+      ? <><Photo src={d.cover} alt={d.coverAlt ?? ''} eager /></>
       : <Plate label={topicName} />}</div>
     <div class="wrap a-head">
       <header class="a-card">
