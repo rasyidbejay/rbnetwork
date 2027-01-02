@@ -22,7 +22,7 @@ sources:
     url: https://www.mediapost.com/publications/article/414839/
   - title: Google AI Overviews drive a drop in organic and paid CTR (Search Engine Land, Seer Interactive study)
     url: https://searchengineland.com/google-ai-overviews-drive-drop-organic-paid-ctr-464212
-  - title: Paid search click share doubles as organic clicks fall (Search Engine Land, Similarweb data, Aleyda Solis)
+  - title: Paid search click share doubles as organic clicks fall (Search Engine Land, Similarweb data)
     url: https://searchengineland.com/paid-search-clicks-double-organic-clicks-fall-study-469519
   - title: Google performance reports show a weird spike in clicks for some sites (Search Engine Roundtable, 3 November 2026)
     url: https://seroundtable.com/google-performance-reports-spike-clicks-42448.html
@@ -51,7 +51,7 @@ Laporan terkini menunjukkan arah bertentangan tentang sama ada jawapan AI mengur
 | SEOcrawl AI | Klik organik Google ke sekumpulan tapak tetap | 16,661 tapak, September 2025 hingga Ogos 2026 berbanding 12 bulan sebelumnya | Klik turun 15%, tapak median turun 20.1%, tera naik 0.4% |
 | Datos State of Search Q1 2026 (melalui MediaPost) | Bahagian carian yang berakhir dengan klik organik | Aliran klik desktop, AS, Disember 2025 hingga Mac 2026 | Bahagian klik organik AS naik daripada 42.0% kepada 44.9%. Carian tanpa klik turun daripada 24.5% kepada 22.4%. |
 | Seer Interactive (melalui Search Engine Land) | Kadar klik lalu organik bagi kata kunci pilihan | 3,119 carian bermaklumat, 42 organisasi, Jun 2024 hingga September 2025 | Kadar klik lalu organik bagi carian yang ada AI Overview jatuh daripada 1.76% kepada 0.61% |
-| Data Similarweb, dianalisis Aleyda Solis | Bahagian klik mengikut jenis hasil | Empat sektor AS, Januari 2025 berbanding Januari 2026 | Bahagian klik organik klasik turun 11 hingga 23 mata peratusan |
+| Data Similarweb, dianalisis seorang perunding SEO | Bahagian klik mengikut jenis hasil | Empat sektor AS, Januari 2025 berbanding Januari 2026 | Bahagian klik organik klasik turun 11 hingga 23 mata peratusan |
 
 Angka Semrush kami baca seperti yang dilaporkan Search Engine Land, dan kami tidak membuka laporan penuhnya. Bagi Eropah, liputan yang sama memberi bahagian klik organik 49.56% dan carian tanpa klik 20.99% pada September.
 
@@ -60,10 +60,10 @@ Angka Semrush kami baca seperti yang dilaporkan Search Engine Land, dan kami tid
 1. **Bahagian bukan bilangan.** Bahagian klik memberitahu sebahagian daripada carian yang berakhir dengan klik organik di mana-mana. Ia tidak bermaksud tapak anda menerima lebih banyak. SEOcrawl pula mengira klik sebenar ke kumpulan tapaknya.
 2. **Klik mungkin tertumpu.** SEOcrawl melaporkan 1% tapak teratas dalam kumpulannya menghasilkan kira-kira 70% klik, dan jumlah keseluruhan ditampung oleh tapak terbesar manakala tapak biasa kehilangan kira-kira satu daripada lima klik. Keadaan itu membolehkan bahagian naik sementara tapak biasa turun. Ia kemungkinan penjelasan, bukan sesuatu yang dibuktikan kajian-kajian ini.
 3. **Peranti dan tempat berbeza.** Laporan Semrush hanya untuk desktop, dan meliputi AS serta Eropah. Telefon bimbit dan Malaysia di luar skopnya.
-4. **Kata kunci berbeza.** Seer melihat carian bermaklumat. Solis melihat empat sektor. Tiada satu pun memberitahu tentang kata kunci anda sendiri.
+4. **Kata kunci berbeza.** Seer melihat carian bermaklumat. Analisis Similarweb melihat empat sektor. Tiada satu pun memberitahu tentang kata kunci anda sendiri.
 5. **Vendor menerbitkan apa yang dilihat alat mereka.** Search Engine Land menyatakan di lamannya bahawa ia dimiliki Semrush. Itu bukan sebab untuk meragui angkanya, tetapi ia sebab untuk melabelkannya sebagai petunjuk arah.
 
-<figure class="ph"><img src="/images/articles/organic-click-data-conflicting-reports-1.jpg" alt="Pandangan udara pejalan kaki di lintasan zebra di antara van yang berhenti." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Grigorii Shcheglov di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/organic-click-data-conflicting-reports-1.jpg" alt="Pandangan udara pejalan kaki di lintasan zebra di antara van yang berhenti." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Senarai semak untuk mana-mana statistik klik
 

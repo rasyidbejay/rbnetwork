@@ -9,7 +9,7 @@ draft: false
 cover: /images/articles/chatgpt-search-volume-claim.jpg
 coverAlt: Tangan menaip pada papan kekunci komputer riba bercahaya di dalam bilik gelap.
 summary:
-  - Dalam temu bual yang disiarkan pada 3 November 2026, Adam Fry dari OpenAI berkata jumlah pertanyaan seakan carian (search-like queries) di ChatGPT kira-kira satu perlima daripada Google.
+  - Dalam temu bual yang disiarkan pada 3 November 2026, ketua produk pengguna ChatGPT berkata jumlah pertanyaan seakan carian (search-like queries) di ChatGPT kira-kira satu perlima daripada Google.
   - OpenAI belum menerbitkan cara ia mengira satu carian. Search Engine Land melaporkan ia belum menerangkan perbandingan itu, dan Google belum mengesahkan atau menafikannya.
   - Anggaran vendor yang lebih lama menggunakan kaedah lain dan hasilnya jauh lebih rendah, jadi jawapannya bergantung pada takrifan.
   - Bagi pemilik tapak web, angka yang berguna ialah trafik rujukan AI anda sendiri, bukan nisbah global.
@@ -26,7 +26,7 @@ sources:
     url: https://peec.ai/blog/the-real-search-engine-market-share-of-chatgpt
 faq:
   - question: Apa sebenarnya yang didakwa OpenAI?
-    answer: Adam Fry, yang mengetuai produk pengguna ChatGPT, memberitahu Big Technology bahawa jumlah pertanyaan seakan carian di ChatGPT kira-kira satu perlima daripada jumlah pertanyaan Google. Ayatnya ialah nisbah jumlah pertanyaan, bukan bahagian pasaran.
+    answer: Ketua produk pengguna ChatGPT memberitahu Big Technology bahawa jumlah pertanyaan seakan carian di ChatGPT kira-kira satu perlima daripada jumlah pertanyaan Google. Ayatnya ialah nisbah jumlah pertanyaan, bukan bahagian pasaran.
   - question: Betulkah 1 trilion carian setahun?
     answer: Angka itu tajuk Search Engine Land, dan kami tidak dapat membuka artikelnya. Ayat OpenAI sendiri ialah nisbah, jadi sebarang jumlah bergantung pada angka Google mana yang didarabkan.
   - question: Bagaimana OpenAI mengira satu carian?
@@ -43,7 +43,7 @@ Satu tajuk berita mengatakan ChatGPT kini mengendalikan satu perlima daripada vo
 
 ## Apa yang sebenarnya dikatakan
 
-Adam Fry, yang mengetuai produk pengguna ChatGPT, memberitahu Alex Kantrowitz dari Big Technology bahawa jumlah pertanyaan seakan carian di ChatGPT kini kira-kira satu perlima daripada jumlah pertanyaan Google. Business Insider memetiknya, dan Big Technology menyiarkan temu bual itu pada 3 November 2026, selepas jamuan makan malam anjuran OpenAI di New York.
+Ketua produk pengguna ChatGPT memberitahu Big Technology bahawa jumlah pertanyaan seakan carian di ChatGPT kini kira-kira satu perlima daripada jumlah pertanyaan Google. Business Insider memetik kenyataan itu, dan Big Technology menyiarkan temu bual itu pada 3 November 2026, selepas jamuan makan malam anjuran OpenAI di New York.
 
 Dua perkataan memikul beban: "search-like" dan "queries". Kedua-duanya tidak ditakrifkan dalam liputan yang kami baca. Search Engine Land melaporkan OpenAI belum menerangkan cara ia mengira carian atau mengira perbandingan itu, dan explainx.ai mencatat Google belum mengesahkan atau menafikannya. Temu bual itu juga dilaporkan menyebut 1.2 bilion pengguna mingguan, naik daripada 1 bilion dua bulan sebelumnya.
 
@@ -78,7 +78,7 @@ Dua perkataan memikul beban: "search-like" dan "queries". Kedua-duanya tidak dit
 <figcaption style="margin-top:12px;font-size:12px;line-height:16px;font-weight:500;letter-spacing:0.02em;color:var(--ink-muted)">Rajah 1. Tiga cara mengira satu carian. Fahaman kami, satu prompt boleh menyebabkan ChatGPT menghantar lebih daripada satu pertanyaan web. Saiz kotak tidak menunjukkan nisbah sebenar.</figcaption>
 </figure>
 
-<figure class="ph"><img src="/images/articles/chatgpt-search-volume-claim-1.jpg" alt="Pita ukur kain yang kusut terletak di atas permukaan cerah." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Ron Lach di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/chatgpt-search-volume-claim-1.jpg" alt="Pita ukur kain yang kusut terletak di atas permukaan cerah." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Kenapa takrifan penting
 

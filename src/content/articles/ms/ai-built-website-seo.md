@@ -75,7 +75,7 @@ Ramai pembina menghasilkan aplikasi satu halaman. HTML pertama yang dihantar pel
 
 Tiada satu pun semakan ini memerlukan kod, tetapi catat setiap keputusan bersama tarikhnya supaya anda boleh membandingkan selepas membuat perubahan. Jalankan semakan 1 dan 2 pada tiga jenis halaman: halaman utama, halaman dalam biasa dan halaman yang memuatkan data, seperti senarai produk. Sesebuah pembina boleh merender sesetengah halaman dengan baik dan yang lain dengan buruk, jadi satu keputusan baik tidak membuktikan banyak.
 
-<figure class="ph"><img src="/images/articles/ai-built-website-seo-1.jpg" alt="Gambar dekat wireframe tapak web lukisan tangan dengan kotak imej dan baris teks tempat letak." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: picjumbo.com di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/ai-built-website-seo-1.jpg" alt="Gambar dekat wireframe tapak web lukisan tangan dengan kotak imej dan baris teks tempat letak." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Gesaan untuk diberikan kepada pembina anda
 

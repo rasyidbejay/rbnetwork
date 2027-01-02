@@ -30,9 +30,9 @@ sources:
     url: https://datatracker.ietf.org/doc/html/rfc7538
 faq:
   - question: Adakah ubah hala 301 menyebabkan kedudukan hilang?
-    answer: Gary Illyes dari Google berkata pada 2016 bahawa ubah hala 30x tidak lagi kehilangan PageRank. Dokumentasi Google menyatakan ubah hala kekal memberi isyarat bahawa sasaran patut menjadi URL kanonik. URL lama masih boleh muncul seketika selepas perpindahan.
+    answer: Seorang penganalisis carian Google berkata pada 2016 bahawa ubah hala 30x tidak lagi kehilangan PageRank. Dokumentasi Google menyatakan ubah hala kekal memberi isyarat bahawa sasaran patut menjadi URL kanonik. URL lama masih boleh muncul seketika selepas perpindahan.
   - question: Adakah Google melayan 308 seperti 301?
-    answer: Ya. Dokumentasi kod status Google menyenaraikan 308 setara dengan 301, dan Gary Illyes berkata pada 2021 bahawa Google menggabungkan kedua-duanya.
+    answer: Ya. Dokumentasi kod status Google menyenaraikan 308 setara dengan 301, dan seorang penganalisis carian Google berkata pada 2021 bahawa Google menggabungkan kedua-duanya.
   - question: Adakah 302 buruk untuk SEO?
     answer: Tidak, jika perpindahan itu memang sementara. Google mengekalkan halaman asal dalam hasil bagi ubah hala sementara. Ia pilihan yang kurang baik untuk perpindahan kekal, kerana anda memberitahu Google bahawa halaman asal mungkin kembali.
   - question: Bila saya perlukan 307 atau 308?
@@ -67,7 +67,7 @@ Halaman ubah hala Google, dikemas kini kali terakhir pada 14 April 2026, menyata
 - **Ubah hala di sisi pelayan** disyorkan. Meta refresh sifar saat dikira kekal dan kelewatan yang lebih lama dikira sementara. Ubah hala JavaScript ialah pilihan terakhir, kerana pemaparan boleh gagal dan Google mungkin tidak pernah melihatnya.
 - **Selepas berpindah,** URL lama mungkin terus muncul seketika. Halaman itu menyatakan ia akan pudar dengan masa.
 
-Halaman kod status Google menyenaraikan 308 setara dengan 301 dan 307 setara dengan 302, serta menyatakan Googlebot mengikut sehingga 10 lompatan ubah hala. Gary Illyes berkata pada 2016 bahawa ubah hala 30x tidak kehilangan PageRank.
+Halaman kod status Google menyenaraikan 308 setara dengan 301 dan 307 setara dengan 302, serta menyatakan Googlebot mengikut sehingga 10 lompatan ubah hala. Seorang penganalisis carian Google berkata pada 2016 bahawa ubah hala 30x tidak kehilangan PageRank.
 
 ## Bila 307 dan 308 penting
 
@@ -125,7 +125,7 @@ Ini bacaan kami terhadap peraturan di atas, bukan senarai daripada Google:
 - **Halaman penyelenggaraan singkat atau tawaran bermusim:** 302.
 - **Domain yang berpindah:** 301 bagi setiap URL lama ke padanan barunya. Jangkakan URL lama kekal dalam hasil seketika.
 
-<figure class="ph"><img src="/images/articles/redirect-types-301-302-307-308-1.jpg" alt="Tiang papan tanda dengan beberapa anak panah yang menunjuk ke arah berbeza di bawah langit biru pucat." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Jonathan Cooper di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/redirect-types-301-302-307-308-1.jpg" alt="Tiang papan tanda dengan beberapa anak panah yang menunjuk ke arah berbeza di bawah langit biru pucat." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Kesilapan yang perlu dielakkan
 
@@ -136,7 +136,7 @@ Ini bacaan kami terhadap peraturan di atas, bukan senarai daripada Google:
 
 ## Di mana ringkasan terkini melampaui dokumentasi
 
-Search Engine Journal meringkaskan perbincangan Google antara Gary Illyes dan Cherry Prommawin pada 5 November. Ia mengatakan 302 tidak menyalurkan isyarat kedudukan dan URL baharu sebahagian besarnya diabaikan. Halaman bertulis Google menyatakan kurang daripada itu: ubah hala sementara tidak memberi isyarat bahawa sasaran kanonik, walaupun sasaran masih boleh diindeks. Illyes berkata pada 2016 bahawa ubah hala 30x tidak kehilangan PageRank. Kedua-dua dakwaan ini tidak sama.
+Search Engine Journal meringkaskan perbincangan antara dua kakitangan carian Google pada 5 November. Ia mengatakan 302 tidak menyalurkan isyarat kedudukan dan URL baharu sebahagian besarnya diabaikan. Halaman bertulis Google menyatakan kurang daripada itu: ubah hala sementara tidak memberi isyarat bahawa sasaran kanonik, walaupun sasaran masih boleh diindeks. Seorang penganalisis carian Google berkata pada 2016 bahawa ubah hala 30x tidak kehilangan PageRank. Kedua-dua dakwaan ini tidak sama.
 
 Artikel itu tidak menamakan videonya, dan kami tidak menemuinya, jadi kami tidak mengulang versi yang lebih kuat. Bahagian tentang kanibalisasi kandungan ialah pendapat penulisnya, bukan Google.
 

@@ -80,7 +80,7 @@ Daripada panduan web.dev:
 5. Pastikan elemen yang boleh diklik kelihatan, lebih besar daripada 8 piksel persegi, dan tetapkan `cursor: pointer`.
 6. Buka accessibility tree dalam Chrome DevTools dan baiki apa yang kelihatan salah.
 
-<figure class="ph"><img src="/images/articles/ai-agent-ready-website-1.jpg" alt="Gambar dekat kod berwarna-warni pada skrin komputer yang gelap." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Nemuel Sereti di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/ai-agent-ready-website-1.jpg" alt="Gambar dekat kod berwarna-warni pada skrin komputer yang gelap." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Apa yang disemak Lighthouse
 

@@ -63,7 +63,7 @@ Equally, using AI is not a violation by itself. Google's guide on generative AI 
 
 AI Mode may run several related searches behind one question, as our [query fan-out explainer](/ai-search/query-fan-out-explained/) sets out, and some advice now suggests a page for each guessed sub-query. Google's AI optimisation guide, updated on 2 December 2026, answers this directly. It says separate content for every variation of how people might search, made mainly to manipulate rankings or AI responses, "violates Google's scaled content abuse spam policy". It adds that a high quantity of pages does not make a site higher quality or more relevant.
 
-<figure class="ph"><img src="/images/articles/programmatic-seo-spam-policy-1.jpg" alt="Rows of numbered post office boxes with matching teal frames." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Jackie A on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/programmatic-seo-spam-policy-1.jpg" alt="Rows of numbered post office boxes with matching teal frames." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Where template pages stay useful (our reading)
 

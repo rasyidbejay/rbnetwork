@@ -16,7 +16,7 @@ summary:
 sources:
   - title: Optimizing your website for generative AI features on Google Search (Google Search Central, updated 10 July 2026)
     url: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
-  - title: "GEO: Generative Engine Optimization (Aggarwal et al., KDD 2024)"
+  - title: "GEO: Generative Engine Optimization (KDD 2024)"
     url: https://arxiv.org/abs/2311.09735
   - title: Google AI Overview Citations From Top-Ranking Pages Drop Sharply (Search Engine Journal, 2 March 2026)
     url: https://www.searchenginejournal.com/google-ai-overview-citations-from-top-ranking-pages-drop-sharply/568637/
@@ -40,7 +40,7 @@ faq:
   - question: Adakah AI Overviews mengurangkan klik ke tapak web?
     answer: Kajian bebas menyatakan klik bagi setiap carian menurun. Pew Research mendapati pengguna mengklik hasil biasa pada 8% lawatan apabila ringkasan AI muncul, berbanding 15% tanpanya. Ahrefs mengaitkan AI Overviews dengan kadar klik lalu 58% lebih rendah bagi hasil teratas. Google mempertikaikan kaedah tersebut dan berkata jumlah klik organik agak stabil.
   - question: Apakah kertas penyelidikan GEO?
-    answer: Istilah ini berasal daripada kertas penyelidikan 2023, GEO, Generative Engine Optimization, oleh Pranjal Aggarwal dan rakan-rakan, yang diterbitkan di persidangan KDD pada 2024. Ia menguji perubahan kandungan pada penanda aras penyelidikan dan melaporkan peningkatan keterlihatan sehingga 40% dalam jawapan enjin generatif. Ia kajian penanda aras, bukan ujian pada ciri AI Google yang sebenar.
+    answer: Istilah ini berasal daripada kertas penyelidikan 2023, GEO, Generative Engine Optimization, oleh sekumpulan penyelidik, yang diterbitkan di persidangan KDD pada 2024. Ia menguji perubahan kandungan pada penanda aras penyelidikan dan melaporkan peningkatan keterlihatan sehingga 40% dalam jawapan enjin generatif. Ia kajian penanda aras, bukan ujian pada ciri AI Google yang sebenar.
 ---
 
 Tanya sepuluh pemasar sama ada GEO menggantikan SEO dan anda akan mendapat sebelas jawapan. Soalan ini penting kerana ia menentukan ke mana pasukan kecil membelanjakan masa bulan depan. Jadi kami merujuk dua jenis bukti yang sepatutnya memberi jawapan: apa yang Google sendiri katakan, dan apa yang diukur oleh kajian bebas.
@@ -53,7 +53,7 @@ Jawapan ringkasnya: bagi Google Search, GEO bukan disiplin berasingan. Google me
 - **AEO**, pengoptimuman enjin jawapan: membantu halaman menjadi jawapan langsung kepada soalan, dalam featured snippet, jawapan suara atau jawapan AI.
 - **GEO**, pengoptimuman enjin generatif: membantu kandungan dipetik, dan diterangkan dengan tepat, dalam jawapan yang ditulis oleh AI.
 
-Istilah GEO berasal daripada kertas penyelidikan 2023 oleh Pranjal Aggarwal dan rakan-rakan, yang diterbitkan di persidangan KDD pada 2024. Kertas itu melaporkan bahawa menulis semula kandungan boleh meningkatkan keterlihatan dalam jawapan enjin generatif sehingga 40%. Angka itu datang daripada penanda aras penyelidikan yang dibina oleh penulisnya, bukan daripada ciri AI Google yang sebenar, jadi ia idea yang berguna, bukan ramalan untuk tapak anda.
+Istilah GEO berasal daripada kertas penyelidikan 2023 oleh sekumpulan penyelidik, yang diterbitkan di persidangan KDD pada 2024. Kertas itu melaporkan bahawa menulis semula kandungan boleh meningkatkan keterlihatan dalam jawapan enjin generatif sehingga 40%. Angka itu datang daripada penanda aras penyelidikan yang dibina oleh penulisnya, bukan daripada ciri AI Google yang sebenar, jadi ia idea yang berguna, bukan ramalan untuk tapak anda.
 
 ## Apa kata Google
 
@@ -125,7 +125,7 @@ Penjelasan Google menjangkakan bahawa kedudukan yang baik dan dipetik oleh AI se
 <figcaption style="margin-top:12px;font-size:12px;line-height:16px;font-weight:500;letter-spacing:0.02em;color:var(--ink-muted)">Rajah 2. Bahagian lawatan ke halaman hasil Google yang berakhir dengan klik, daripada kajian pelayaran Pew Research Center terhadap 900 orang dewasa di Amerika Syarikat (Mac 2025). Google mempertikaikan kaedah kajian itu.</figcaption>
 </figure>
 
-**Hujah balas Google.** Pada Ogos 2025, ketua Search Google, Liz Reid, menulis bahawa jumlah klik organik daripada Search agak stabil dari tahun ke tahun, dan bahawa sedikit lebih banyak klik kini ialah klik berkualiti, iaitu apabila orang tidak segera kembali. Catatan itu tidak memberi angka, jadi sukar diuji. Kedua-duanya boleh benar serentak: lebih sedikit klik bagi setiap carian, lebih banyak carian secara keseluruhan.
+**Hujah balas Google.** Pada Ogos 2025, ketua Search Google menulis bahawa jumlah klik organik daripada Search agak stabil dari tahun ke tahun, dan bahawa sedikit lebih banyak klik kini ialah klik berkualiti, iaitu apabila orang tidak segera kembali. Catatan itu tidak memberi angka, jadi sukar diuji. Kedua-duanya boleh benar serentak: lebih sedikit klik bagi setiap carian, lebih banyak carian secara keseluruhan.
 
 ## Di mana SEO dan GEO benar-benar berbeza
 

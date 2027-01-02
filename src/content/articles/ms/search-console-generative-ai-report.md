@@ -103,7 +103,7 @@ Tiga peraturan pengiraan menjelaskan kebanyakan kekeliruan yang kami lihat.
 - **AI Overview ialah satu kedudukan.** Halaman definisi Google menyatakan AI Overview menduduki satu kedudukan pada halaman hasil carian, dan setiap pautan di dalamnya diberi kedudukan yang sama. Menjadi sumber pertama atau kelima dalam ringkasan kelihatan serupa.
 - **AI Mode berfungsi seperti halaman hasil carian.** Kedudukan mengikut kaedah biasa, dan soalan susulan dianggap pertanyaan baharu dengan tera, kedudukan dan klik tersendiri.
 
-John Mueller dari Google mengakui had ini pada September, dengan berkata kedudukan bagi ciri ini sukar dilaporkan dengan cara yang berguna, menurut Search Engine Journal. Laporan yang sama menyatakan tera boleh dikira apabila AI Overview dimuatkan walaupun pembaca tidak pernah menatal ke pautan anda. Bacaan kami: anggap tera AI sebagai ukuran kelayakan dan jangkauan, bukan perhatian.
+Seorang penasihat carian Google mengakui had ini pada September, dengan berkata kedudukan bagi ciri ini sukar dilaporkan dengan cara yang berguna, menurut Search Engine Journal. Laporan yang sama menyatakan tera boleh dikira apabila AI Overview dimuatkan walaupun pembaca tidak pernah menatal ke pautan anda. Bacaan kami: anggap tera AI sebagai ukuran kelayakan dan jangkauan, bukan perhatian.
 
 <figure style="margin:32px 0">
 <svg class="rbg" style="display:block;width:100%;max-width:560px;height:auto" viewBox="0 0 560 330" role="img" aria-labelledby="rbg-d-title rbg-d-desc" xmlns="http://www.w3.org/2000/svg">

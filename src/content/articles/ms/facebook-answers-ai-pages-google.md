@@ -9,8 +9,8 @@ draft: false
 cover: /images/articles/facebook-answers-ai-pages-google.jpg
 coverAlt: Gambar dekat sebelah tangan mengetuk skrin telefon yang dipegang oleh tangan sebelah lagi.
 summary:
-  - Halaman Facebook Answers tulisan AI di bawah facebook.com/fb-answers/ dilaporkan diindeks Google, dengan Glenn Gabe menyebut kira-kira 6 juta URL.
-  - Melabelkannya sebagai penyalahgunaan kandungan berskala (scaled content abuse) ialah pendapat Glenn Gabe. Dalam liputan yang kami baca, Google belum mengulas.
+  - Halaman Facebook Answers tulisan AI di bawah facebook.com/fb-answers/ dilaporkan diindeks Google, dengan seorang perunding SEO menyebut kira-kira 6 juta URL.
+  - Melabelkannya sebagai penyalahgunaan kandungan berskala (scaled content abuse) ialah pendapat seorang perunding SEO. Dalam liputan yang kami baca, Google belum mengulas.
   - Dasar spam Google menguji tujuan sesuatu halaman, bukan sama ada AI yang menulisnya, jadi pihak luar tidak boleh memutuskan kes ini.
   - Bagi penerbit kecil, pengajarannya sempit. Ini satu kes pada domain yang sangat besar, dan ia bukan bukti bahawa halaman yang dihasilkan beramai-ramai selamat atau tidak selamat.
 sources:
@@ -22,9 +22,9 @@ faq:
   - question: Apakah halaman Facebook Answers?
     answer: Ia halaman yang dijana AI di bawah facebook.com/fb-answers/. Setiap satu meringkaskan sesuatu topik berdasarkan siaran dan halaman Facebook yang awam, dan Search Engine Roundtable melaporkan Google telah mengindeks halaman daripada direktori itu.
   - question: Berapa banyak halaman ini ada dalam Google?
-    answer: Kira-kira 6 juta, berdasarkan tangkapan skrin semakan terhadap indeks Google yang dipetik oleh Glenn Gabe dan Search Engine Roundtable. Kaedahnya tidak dinyatakan, jadi anggaplah ia gambaran kasar dan bukan bilangan tepat.
+    answer: Kira-kira 6 juta, berdasarkan tangkapan skrin semakan terhadap indeks Google yang dipetik oleh seorang perunding SEO dan Search Engine Roundtable. Kaedahnya tidak dinyatakan, jadi anggaplah ia gambaran kasar dan bukan bilangan tepat.
   - question: Adakah ini penyalahgunaan kandungan berskala?
-    answer: Itu penilaian Glenn Gabe. Dasar Google menanyakan sama ada halaman dibuat terutamanya untuk mempermainkan kedudukan atau untuk membantu orang, dan Google belum mengulas dalam liputan yang kami baca. Tiada pihak di luar Google yang boleh memutuskannya.
+    answer: Itu penilaian seorang perunding SEO. Dasar Google menanyakan sama ada halaman dibuat terutamanya untuk mempermainkan kedudukan atau untuk membantu orang, dan Google belum mengulas dalam liputan yang kami baca. Tiada pihak di luar Google yang boleh memutuskannya.
   - question: Adakah Google melarang halaman tulisan AI?
     answer: Tidak begitu. Dasar itu menyatakan masalahnya ialah menghasilkan halaman secara besar-besaran tanpa menambah nilai, walau bagaimana ia dibuat. Menggunakan AI generatif untuk membuat banyak halaman yang tidak memberi apa-apa kepada pengguna ialah salah satu contoh yang disenaraikan.
   - question: Patutkah saya meniru pendekatan ini pada tapak saya?
@@ -39,12 +39,12 @@ Direktori halaman tulisan AI di facebook.com dilaporkan muncul dalam Google pada
 
 Halaman Facebook Answers terletak di bawah facebook.com/fb-answers/. Setiap satu ialah ringkasan topik yang ditulis AI, dibina daripada siaran dan halaman Facebook yang awam. Search Engine Roundtable melaporkan pada 5 November bahawa Google telah mengindeks halaman daripada direktori itu dan halaman tersebut muncul dalam hasil carian.
 
-Dua orang dikreditkan kerana menyedarinya. Saul Westbrook dari Peripheral Creative berkata beliau perasan pada Jun 2026 bahawa Meta secara senyap telah menyebabkan jutaan halaman ini diindeks. Glenn Gabe pula berkata direktori itu mula diisi pada Julai, dan beliau menunjukkan halaman yang tersenarai untuk jutaan carian dalam hasil biasa, AI Overviews dan AI Mode.
+Dua orang dikreditkan kerana menyedarinya. Seseorang di Peripheral Creative berkata mereka perasan pada Jun 2026 bahawa Meta secara senyap telah menyebabkan jutaan halaman ini diindeks. Seorang perunding SEO pula berkata direktori itu mula diisi pada Julai, dan menunjukkan halaman yang tersenarai untuk jutaan carian dalam hasil biasa, AI Overviews dan AI Mode.
 
 <figure style="margin:32px 0">
 <svg class="rbg" style="display:block;width:100%;max-width:600px;height:auto" viewBox="0 0 600 250" role="img" aria-labelledby="rbg-c2-title rbg-c2-desc" xmlns="http://www.w3.org/2000/svg">
 <title id="rbg-c2-title">Facebook Answers, fakta dan pendapat</title>
-<desc id="rbg-c2-desc">Dua lajur. Dilaporkan sebagai fakta, dengan sumber dinamakan bagi setiap item: direktori wujud, halaman ialah ringkasan AI bagi siaran awam, Google telah mengindeksnya, kira-kira 6 juta URL diindeks. Pendapat atau belum disahkan: penyalahgunaan kandungan berskala ialah pandangan Glenn Gabe, halaman tidak akan kekal diindeks ialah jangkaan Barry Schwartz, Instagram melakukan perkara yang sama ialah khabar angin.</desc>
+<desc id="rbg-c2-desc">Dua lajur. Dilaporkan sebagai fakta, dengan sumber dinamakan bagi setiap item: direktori wujud, halaman ialah ringkasan AI bagi siaran awam, Google telah mengindeksnya, kira-kira 6 juta URL diindeks. Pendapat atau belum disahkan: penyalahgunaan kandungan berskala ialah pandangan seorang perunding SEO, halaman tidak akan kekal diindeks ialah jangkaan editor Search Engine Roundtable, Instagram melakukan perkara yang sama ialah khabar angin.</desc>
 <style>
 .rbg text { font-family: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
 .rbg .lab { font-size: 16px; font-weight: 500; fill: var(--ink, #1B1B18); }
@@ -62,8 +62,8 @@ Dua orang dikreditkan kerana menyedarinya. Saul Westbrook dari Peripheral Creati
 <text class="sub" x="34" y="166">Kira-kira 6 juta URL (anggaran)</text>
 <text class="sub" x="34" y="196">Muncul dalam AI Overviews, AI Mode</text>
 <text class="lab" x="334" y="42">Pendapat atau belum disahkan</text>
-<text class="sub" x="334" y="76">Penyalahgunaan berskala (Gabe)</text>
-<text class="sub" x="334" y="106">Tidak kekal diindeks (Schwartz)</text>
+<text class="sub" x="334" y="76">Penyalahgunaan berskala (perunding)</text>
+<text class="sub" x="334" y="106">Tidak kekal diindeks (editor)</text>
 <text class="sub" x="334" y="136">Instagram juga? (khabar angin)</text>
 <text class="sub" x="334" y="166">Anggaran trafik (belum disemak)</text>
 <text class="sub" x="334" y="196">Google belum mengulas</text>
@@ -73,9 +73,9 @@ Dua orang dikreditkan kerana menyedarinya. Saul Westbrook dari Peripheral Creati
 
 ## Berapa nilai angka itu
 
-Angka sekitar 6 juta datang daripada tangkapan skrin semakan terhadap indeks Google, dan laporan itu tidak menyatakan pertanyaan yang digunakan. Westbrook turut berkongsi anggaran trafik Semrush bagi direktori itu, tetapi laporan tidak mencetak angkanya, dan kami tidak mengesahkan sebarang angka trafik. Anggaplah semuanya kasar. Pihak di luar sesebuah syarikat hanya boleh menganggar berapa banyak halamannya yang dipegang Google, sebab itu kami menganggap 6 juta sebagai gambaran kasar dan bukan bilangan tepat.
+Angka sekitar 6 juta datang daripada tangkapan skrin semakan terhadap indeks Google, dan laporan itu tidak menyatakan pertanyaan yang digunakan. Orang yang sama turut berkongsi anggaran trafik Semrush bagi direktori itu, tetapi laporan tidak mencetak angkanya, dan kami tidak mengesahkan sebarang angka trafik. Anggaplah semuanya kasar. Pihak di luar sesebuah syarikat hanya boleh menganggar berapa banyak halamannya yang dipegang Google, sebab itu kami menganggap 6 juta sebagai gambaran kasar dan bukan bilangan tepat.
 
-<figure class="ph"><img src="/images/articles/facebook-answers-ai-pages-google-1.jpg" alt="Tepi timbunan tinggi kertas putih, dalam hitam putih." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Michaela St di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/facebook-answers-ai-pages-google-1.jpg" alt="Tepi timbunan tinggi kertas putih, dalam hitam putih." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Apa sebenarnya yang diuji dasar Google
 
@@ -89,7 +89,7 @@ Pandangan kami, dengan kedua-dua pihak dinyatakan. Pembela boleh berkata setiap 
 
 ## Apa yang tidak kami dakwa
 
-- Kami tidak mendakwa Google akan bertindak, atau tidak akan bertindak. Barry Schwartz menjangka halaman itu tidak akan kekal diindeks lama, dan itu pandangannya.
+- Kami tidak mendakwa Google akan bertindak, atau tidak akan bertindak. Editor Search Engine Roundtable menjangka halaman itu tidak akan kekal diindeks lama, dan itu pandangan editor tersebut.
 - Kami tidak mengulang anggaran lawatan bulanan, kerana kami tidak dapat menyemaknya.
 - Kami tidak mengatakan kandungan tulisan AI dihukum. Dasar Google menyatakan sebaliknya.
 

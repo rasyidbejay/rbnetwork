@@ -18,7 +18,7 @@ sources:
     url: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
   - title: Do You Need an SEO? Tips for Hiring an SEO (Google Search Central, updated 5 June 2026)
     url: https://developers.google.com/search/docs/fundamentals/do-i-need-seo
-  - title: "GEO: Generative Engine Optimization (Aggarwal et al., KDD 2024)"
+  - title: "GEO: Generative Engine Optimization (KDD 2024)"
     url: https://arxiv.org/abs/2311.09735
 faq:
   - question: Apakah perbezaan antara SEO, AEO dan GEO?
@@ -84,7 +84,7 @@ AEO menyasarkan saat apabila carian berakhir tanpa lawatan, kerana jawapan dipap
 
 ## GEO: dipetik dan diterangkan dengan tepat
 
-GEO terpakai kepada jawapan yang ditulis AI dengan mengambil daripada beberapa sumber. Matlamatnya dua: halaman anda dipetik, dan jawapan itu menerangkan perniagaan anda dengan betul. Istilah ini datang daripada kertas penyelidikan 2023 oleh Pranjal Aggarwal dan rakan, diterbitkan di persidangan KDD pada 2024, yang menguji perubahan kandungan pada penanda arasnya sendiri. Ia bukan ujian pada ciri langsung Google, jadi anggap ia asal usul perkataan itu, bukan ramalan untuk laman anda.
+GEO terpakai kepada jawapan yang ditulis AI dengan mengambil daripada beberapa sumber. Matlamatnya dua: halaman anda dipetik, dan jawapan itu menerangkan perniagaan anda dengan betul. Istilah ini datang daripada kertas penyelidikan 2023 oleh sekumpulan penyelidik, diterbitkan di persidangan KDD pada 2024, yang menguji perubahan kandungan pada penanda arasnya sendiri. Ia bukan ujian pada ciri langsung Google, jadi anggap ia asal usul perkataan itu, bukan ramalan untuk laman anda.
 
 <figure style="margin:32px 0">
 <svg class="rbg" style="display:block;width:100%;max-width:560px;height:auto" viewBox="0 0 560 270" role="img" aria-labelledby="rbg-c2-title rbg-c2-desc" xmlns="http://www.w3.org/2000/svg">
@@ -175,7 +175,7 @@ Apa pun yang terpakai kepada anda, pilih satu nombor untuk dipantau sebelum meng
 
 Jika anda juga menjalankan iklan berbayar di perkhidmatan AI, itu keputusan yang berbeza. Kami membincangkannya dalam [ChatGPT Ads di Malaysia dan Singapura](/ms/ai-search/chatgpt-ads-malaysia-singapore/).
 
-<figure class="ph"><img src="/images/articles/seo-aeo-geo-explained-1.jpg" alt="Pemandangan hitam putih rumah kedai lama di George Town, Pulau Pinang, dengan menara moden di belakangnya." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Kelvin Zyteng di Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/seo-aeo-geo-explained-1.jpg" alt="Pemandangan hitam putih rumah kedai lama di George Town, Pulau Pinang, dengan menara moden di belakangnya." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Soalan untuk ditanya kepada agensi
 
@@ -204,7 +204,7 @@ Halaman pengambilan pakar SEO Google menamakan beberapa tanda amaran:
 
 Bacaan kami ialah "kami boleh menjamin petikan AI" tergolong dalam senarai yang sama.
 
-<figure class="ph"><img src="/images/articles/seo-aeo-geo-explained-2.jpg" alt="Kerusi pejabat hitam di sepanjang meja persidangan dalam bilik mesyuarat yang terang." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Michael Fousert di Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/seo-aeo-geo-explained-2.jpg" alt="Kerusi pejabat hitam di sepanjang meja persidangan dalam bilik mesyuarat yang terang." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Glosari ringkas
 

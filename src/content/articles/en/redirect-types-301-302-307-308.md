@@ -30,9 +30,9 @@ sources:
     url: https://datatracker.ietf.org/doc/html/rfc7538
 faq:
   - question: Does a 301 redirect lose ranking?
-    answer: Google's Gary Illyes said in 2016 that 30x redirects no longer lose PageRank. Google's documentation says a permanent redirect signals that the target should be the canonical URL. Old URLs can still appear for a while after a move.
+    answer: A Google search analyst said in 2016 that 30x redirects no longer lose PageRank. Google's documentation says a permanent redirect signals that the target should be the canonical URL. Old URLs can still appear for a while after a move.
   - question: Does Google treat 308 like 301?
-    answer: Yes. Google's status code documentation lists 308 as equivalent to 301, and Gary Illyes said in 2021 that Google merges the two.
+    answer: Yes. Google's status code documentation lists 308 as equivalent to 301, and a Google search analyst said in 2021 that Google merges the two.
   - question: Is a 302 bad for SEO?
     answer: Not if the move really is temporary. Google keeps the original page in results for a temporary redirect. It is a poor choice for a permanent move, because you are telling Google the original may come back.
   - question: When do I need 307 or 308?
@@ -67,7 +67,7 @@ Google's redirect page, last updated on 14 April 2026, makes these points:
 - **Server-side redirects** are recommended. A meta refresh of zero seconds counts as permanent and a longer delay as temporary. A JavaScript redirect is a last resort, because rendering can fail and Google may never see it.
 - **After a move,** the old URL may keep appearing for a while. The page says this fades over time.
 
-Google's status code page lists 308 as equivalent to 301 and 307 as equivalent to 302, and says Googlebot follows up to 10 redirect hops. Gary Illyes said in 2016 that 30x redirects do not lose PageRank.
+Google's status code page lists 308 as equivalent to 301 and 307 as equivalent to 302, and says Googlebot follows up to 10 redirect hops. A Google search analyst said in 2016 that 30x redirects do not lose PageRank.
 
 ## When 307 and 308 matter
 
@@ -125,7 +125,7 @@ These are our reading of the rules above, not a Google list:
 - **A short maintenance page or a seasonal offer:** 302.
 - **A moved domain:** 301 for each old URL to its new equivalent. Expect old URLs to linger in results for a while.
 
-<figure class="ph"><img src="/images/articles/redirect-types-301-302-307-308-1.jpg" alt="A signpost with several arrow signs pointing in different directions against a pale blue sky." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Jonathan Cooper on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/redirect-types-301-302-307-308-1.jpg" alt="A signpost with several arrow signs pointing in different directions against a pale blue sky." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Mistakes to avoid
 
@@ -136,7 +136,7 @@ These are our reading of the rules above, not a Google list:
 
 ## Where a recent summary goes further
 
-Search Engine Journal summarised a Google discussion between Gary Illyes and Cherry Prommawin on 5 November. It says a 302 does not pass ranking signals and the new URL is largely ignored. Google's written page says less: a temporary redirect does not signal the target as canonical, though the target may still be indexed. Illyes said in 2016 that 30x redirects do not lose PageRank. These are not the same claim.
+Search Engine Journal summarised a discussion between two Google search staff on 5 November. It says a 302 does not pass ranking signals and the new URL is largely ignored. Google's written page says less: a temporary redirect does not signal the target as canonical, though the target may still be indexed. A Google search analyst said in 2016 that 30x redirects do not lose PageRank. These are not the same claim.
 
 The article does not name the video, and we could not find it, so we do not repeat the stronger version. Its section on content cannibalisation is the author's opinion, not Google's.
 

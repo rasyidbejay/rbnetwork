@@ -23,7 +23,7 @@ sources:
     url: https://developers.google.com/search/docs/appearance/ai-features
   - title: Introducing Search Generative AI performance reports in Search Console (Google Search Central Blog, 3 June 2026)
     url: https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports
-  - title: A Reflection on SEO and AI Search in 2025 (Lily Ray)
+  - title: A Reflection on SEO and AI Search in 2025 
     url: https://lilyraynyc.substack.com/p/a-reflection-on-seo-and-ai-search
   - title: Best AI Brand Monitoring Tools in 2026 (Dupple, prices as of June 2026)
     url: https://dupple.com/learn/best-ai-brand-monitoring-tools
@@ -89,9 +89,9 @@ SparkToro and Gumshoe.ai ran 12 brand-recommendation prompts, covering things li
 
 What held steadier was frequency. Bose, Sony, Sennheiser and Apple appeared in 55% to 77% of headphone responses. The authors' conclusion was that how often a brand appears across many runs is a better signal than a single position, and that tools reporting an "AI ranking position" can mislead.
 
-Read that with care. Gumshoe.ai sells AI tracking tools, and Rand Fishkin disclosed the partnership. The study is not peer reviewed. Its authors say open questions remain about how many runs are enough, and whether API calls vary the way typed prompts do. It is the best public evidence we found, not a settled result.
+Read that with care. Gumshoe.ai sells AI tracking tools, and SparkToro disclosed the partnership. The study is not peer reviewed. Its authors say open questions remain about how many runs are enough, and whether API calls vary the way typed prompts do. It is the best public evidence we found, not a settled result.
 
-<figure class="ph"><img src="/images/articles/ai-visibility-tools-guide-1.jpg" alt="Hands at a laptop and a notebook beside a printed sheet of charts on a dark desk" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Lukas Blazek on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/ai-visibility-tools-guide-1.jpg" alt="Hands at a laptop and a notebook beside a printed sheet of charts on a dark desk" width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Free checks to try first
 
@@ -113,7 +113,7 @@ Our guides cover the [Search Console report](/ai-search/search-console-generativ
 
 ## Is it worth the money?
 
-Ahrefs lists Brand Radar plans from about US$199 to US$699 a month, depending on the platforms. Comparison sites list entry plans from around US$29 a month, but prices change often and those sites may use affiliate links. SEO consultant Lily Ray has argued that there are now far more AI search tools than paying users, and that the big SEO suites have added their own versions.
+Ahrefs lists Brand Radar plans from about US$199 to US$699 a month, depending on the platforms. Comparison sites list entry plans from around US$29 a month, but prices change often and those sites may use affiliate links. One well-known SEO consultant has argued that there are now far more AI search tools than paying users, and that the big SEO suites have added their own versions.
 
 Google, for its part, says no additional requirements or special optimisation apply to AI Overviews and AI Mode. Our view: for a small site, the free checks give you a baseline, and a monthly plan adds little until you have a reason to track many prompts or competitors. For the wider argument, see [GEO vs SEO in 2026](/ai-search/geo-vs-seo-2026/).
 

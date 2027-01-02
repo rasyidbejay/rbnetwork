@@ -67,7 +67,7 @@ Ada bacaan lain yang mungkin, dan kami tidak dapat memastikan yang mana betul. O
 
 Angka Fractl memerlukan kehati-hatian yang sama. Ia melaporkan penurunan 29% dalam volum carian, tetapi bagi kata kunci yang dikaitkan dengan 379 jenama, bukan bagi SEO sebagai topik, dan kami tidak dapat mengesahkan dengan tepat bagaimana 29% itu dikira. Jangan petik ia sebagai ukuran minat terhadap SEO.
 
-<figure class="ph"><img src="/images/articles/is-seo-interest-falling-1.jpg" alt="Carta garis bergerigi pada skrin komputer riba" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Markus Winkler di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/is-seo-interest-falling-1.jpg" alt="Carta garis bergerigi pada skrin komputer riba" width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Apa yang ditambah oleh data trafik dan klik
 

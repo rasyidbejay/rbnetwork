@@ -18,7 +18,7 @@ sources:
     url: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
   - title: Do You Need an SEO? Tips for Hiring an SEO (Google Search Central, updated 5 June 2026)
     url: https://developers.google.com/search/docs/fundamentals/do-i-need-seo
-  - title: "GEO: Generative Engine Optimization (Aggarwal et al., KDD 2024)"
+  - title: "GEO: Generative Engine Optimization (KDD 2024)"
     url: https://arxiv.org/abs/2311.09735
 faq:
   - question: What is the difference between SEO, AEO and GEO?
@@ -84,7 +84,7 @@ AEO aims at the moment when a search ends without a visit, because the answer is
 
 ## GEO: be cited and described accurately
 
-GEO applies to answers that an AI writes by pulling from several sources. The goal is twofold: that your page is cited, and that the answer describes your business correctly. The term comes from a 2023 research paper by Pranjal Aggarwal and colleagues, published at the KDD conference in 2024, which tested content changes on its own benchmark. It was not a test on Google's live features, so treat it as the origin of the word, not a forecast for your site.
+GEO applies to answers that an AI writes by pulling from several sources. The goal is twofold: that your page is cited, and that the answer describes your business correctly. The term comes from a 2023 research paper by a group of researchers, published at the KDD conference in 2024, which tested content changes on its own benchmark. It was not a test on Google's live features, so treat it as the origin of the word, not a forecast for your site.
 
 <figure style="margin:32px 0">
 <svg class="rbg" style="display:block;width:100%;max-width:560px;height:auto" viewBox="0 0 560 270" role="img" aria-labelledby="rbg-c2-title rbg-c2-desc" xmlns="http://www.w3.org/2000/svg">
@@ -175,7 +175,7 @@ Whichever applies to you, choose one number to watch before you change anything:
 
 If you also run paid ads on an AI service, that is a different decision. We cover it in [ChatGPT Ads in Malaysia and Singapore](/ai-search/chatgpt-ads-malaysia-singapore/).
 
-<figure class="ph"><img src="/images/articles/seo-aeo-geo-explained-1.jpg" alt="A black and white view of old shophouses in George Town, Penang, with a modern tower behind them." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Kelvin Zyteng on Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/seo-aeo-geo-explained-1.jpg" alt="A black and white view of old shophouses in George Town, Penang, with a modern tower behind them." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Questions to ask an agency
 
@@ -204,7 +204,7 @@ Google's hiring page names several warning signs:
 
 Our reading is that "we can guarantee AI citations" belongs in the same list.
 
-<figure class="ph"><img src="/images/articles/seo-aeo-geo-explained-2.jpg" alt="Black office chairs along a conference table in a bright meeting room." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Michael Fousert on Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/seo-aeo-geo-explained-2.jpg" alt="Black office chairs along a conference table in a bright meeting room." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## A short glossary
 

@@ -22,7 +22,7 @@ sources:
     url: https://www.mediapost.com/publications/article/414839/
   - title: Google AI Overviews drive a drop in organic and paid CTR (Search Engine Land, Seer Interactive study)
     url: https://searchengineland.com/google-ai-overviews-drive-drop-organic-paid-ctr-464212
-  - title: Paid search click share doubles as organic clicks fall (Search Engine Land, Similarweb data, Aleyda Solis)
+  - title: Paid search click share doubles as organic clicks fall (Search Engine Land, Similarweb data)
     url: https://searchengineland.com/paid-search-clicks-double-organic-clicks-fall-study-469519
   - title: Google performance reports show a weird spike in clicks for some sites (Search Engine Roundtable, 3 November 2026)
     url: https://seroundtable.com/google-performance-reports-spike-clicks-42448.html
@@ -51,7 +51,7 @@ Recent reports point in opposite directions on whether AI answers cost websites 
 | SEOcrawl AI | Google organic clicks to a fixed group of sites | 16,661 sites, September 2025 to August 2026 against the 12 months before | Clicks down 15%, median site down 20.1%, impressions up 0.4% |
 | Datos State of Search Q1 2026 (via MediaPost) | Share of searches that end in an organic click | Desktop clickstream, US, December 2025 to March 2026 | US organic click share rose from 42.0% to 44.9%. Zero-click searches fell from 24.5% to 22.4%. |
 | Seer Interactive (via Search Engine Land) | Organic click-through rate on chosen queries | 3,119 informational queries, 42 organisations, June 2024 to September 2025 | Organic click-through rate on queries with an AI Overview fell from 1.76% to 0.61% |
-| Similarweb data, analysed by Aleyda Solis | Click share by result type | Four US verticals, January 2025 against January 2026 | Classic organic click share down 11 to 23 percentage points |
+| Similarweb data, analysed by an SEO consultant | Click share by result type | Four US verticals, January 2025 against January 2026 | Classic organic click share down 11 to 23 percentage points |
 
 We read the Semrush figures as reported by Search Engine Land and did not open the full report. For Europe, the same coverage gives an organic click share of 49.56% and zero-click searches of 20.99% in September.
 
@@ -60,10 +60,10 @@ We read the Semrush figures as reported by Search Engine Land and did not open t
 1. **A share is not a count.** Click share says what fraction of searches end in an organic click somewhere. It does not say your site received more of them. SEOcrawl counts actual clicks to its group of sites.
 2. **Clicks may concentrate.** SEOcrawl reports that the top 1% of sites in its group produce about 70% of clicks, and that the total is held up by the largest sites while the typical site lost about one click in five. That would let a share rise while a typical site falls. It is a possible explanation, not something any of these studies proves.
 3. **Device and place differ.** Semrush's report is desktop only, and covers the US and Europe. Mobile and Malaysia are outside it.
-4. **Queries differ.** Seer looked at informational queries. Solis looked at four verticals. Neither tells you about your own queries.
+4. **Queries differ.** Seer looked at informational queries. The Similarweb analysis looked at four verticals. Neither tells you about your own queries.
 5. **Vendors publish what their tools see.** Search Engine Land says on its pages that it is owned by Semrush. That is not a reason to doubt the figures, but it is a reason to label them directional.
 
-<figure class="ph"><img src="/images/articles/organic-click-data-conflicting-reports-1.jpg" alt="Aerial view of pedestrians on a zebra crossing between parked vans." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Grigorii Shcheglov on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/organic-click-data-conflicting-reports-1.jpg" alt="Aerial view of pedestrians on a zebra crossing between parked vans." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## A checklist for any click statistic
 

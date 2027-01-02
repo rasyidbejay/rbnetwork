@@ -61,7 +61,7 @@ We found no independent survey of Malaysian website prices, so we used one agenc
 
 We found no Malaysian agency that publishes a price for an Astro site, so expect a custom quote.
 
-<figure class="ph"><img src="/images/articles/wordpress-vs-astro-small-business-1.jpg" alt="Green metal shutters on a small shop, half open to show a bicycle and stock inside." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Annelie Valera on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/wordpress-vs-astro-small-business-1.jpg" alt="Green metal shutters on a small shop, half open to show a bicycle and stock inside." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Running costs after launch
 

@@ -80,7 +80,7 @@ From the web.dev guide:
 5. Make clickable elements visible, larger than 8 square pixels, and set `cursor: pointer`.
 6. Open the accessibility tree in Chrome DevTools and fix what looks wrong.
 
-<figure class="ph"><img src="/images/articles/ai-agent-ready-website-1.jpg" alt="Close-up of colourful code on a dark computer screen." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Nemuel Sereti on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/ai-agent-ready-website-1.jpg" alt="Close-up of colourful code on a dark computer screen." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## What Lighthouse checks
 

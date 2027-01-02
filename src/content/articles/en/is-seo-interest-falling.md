@@ -67,7 +67,7 @@ There are other possible readings, and we cannot tell which is right. People may
 
 The Fractl figure needs the same care. It reported a 29% decline in search volume, but for keywords tied to 379 brands, not for SEO as a topic, and we could not confirm exactly how the 29% is calculated. Do not quote it as a measure of interest in SEO.
 
-<figure class="ph"><img src="/images/articles/is-seo-interest-falling-1.jpg" alt="A jagged line chart on a laptop screen" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Markus Winkler on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/is-seo-interest-falling-1.jpg" alt="A jagged line chart on a laptop screen" width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## What the traffic and click data add
 

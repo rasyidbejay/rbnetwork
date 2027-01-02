@@ -19,7 +19,7 @@ sources:
     url: https://support.google.com/analytics/answer/13051316
   - title: ChatGPT traffic drop appears to be a tracking problem (Search Engine Journal, 15 October 2026)
     url: https://www.searchenginejournal.com/chatgpt-traffic-drop-appears-to-be-a-tracking-problem/
-  - title: ChatGPT UTM tag loss was a bug, says Adobe's Huesler (Relevant Audience, October 2026)
+  - title: ChatGPT UTM tag loss was a bug, says Adobe (Relevant Audience, October 2026)
     url: https://www.relevantaudience.com/analytics/chatgpt-utm-tag-bug-fixed-openai-confirmed-adobe/
   - title: Optimizing your website for generative AI features on Google Search (Google Search Central, updated 10 July 2026)
     url: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
@@ -93,7 +93,7 @@ Halaman bantuan Google mempunyai contoh AI assistants sendiri dan menyatakan bah
 
 ## Jurang teg ChatGPT pada Oktober
 
-Bermula kira-kira 8 Oktober, pautan sebaris ChatGPT dilaporkan berhenti membawa teg `utm_source=chatgpt.com`, dan kebanyakan klik juga tidak membawa rujuk, jadi banyak lawatan jatuh ke dalam Direct. Search Engine Journal dan Relevant Audience melaporkan bahawa Cedric Huesler dari Adobe dimaklumkan oleh OpenAI bahawa ia pepijat (bug), dan pembaikan mula dilancarkan awal 15 Oktober. Kami tidak menjumpai kenyataan awam OpenAI, jadi pengesahan itu daripada pihak kedua. Pautan dalam panel Sources dan pautan membeli-belah kekal membawa teg.
+Bermula kira-kira 8 Oktober, pautan sebaris ChatGPT dilaporkan berhenti membawa teg `utm_source=chatgpt.com`, dan kebanyakan klik juga tidak membawa rujuk, jadi banyak lawatan jatuh ke dalam Direct. Search Engine Journal dan Relevant Audience melaporkan bahawa seorang kakitangan Adobe dimaklumkan oleh OpenAI bahawa ia pepijat (bug), dan pembaikan mula dilancarkan awal 15 Oktober. Kami tidak menjumpai kenyataan awam OpenAI, jadi pengesahan itu daripada pihak kedua. Pautan dalam panel Sources dan pautan membeli-belah kekal membawa teg.
 
 Apa yang perlu dilakukan:
 
@@ -101,7 +101,7 @@ Apa yang perlu dilakukan:
 - **Baca ChatGPT dan Direct bersama** untuk halaman yang terjejas dan halaman utama anda, jangan anggap penurunan itu sebagai trafik yang hilang.
 - **Jangan bina semula laporan anda kerana satu minggu.** Tiada pengisian semula data diumumkan, jadi lawatan Direct itu kekal dalam Direct.
 
-<figure class="ph"><img src="/images/articles/track-ai-search-traffic-ga4-1.jpg" alt="Komputer riba di atas sofa kelabu yang menunjukkan papan pemuka analitik dengan carta dan peta dunia." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Lukas Blazek di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/track-ai-search-traffic-ga4-1.jpg" alt="Komputer riba di atas sofa kelabu yang menunjukkan papan pemuka analitik dengan carta dan peta dunia." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Laporkan dengan jujur
 

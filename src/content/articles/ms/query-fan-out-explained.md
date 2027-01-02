@@ -12,7 +12,7 @@ summary:
   - Query fan-out bermaksud satu soalan dipecahkan kepada beberapa carian berkaitan yang berjalan serentak, dan hasilnya digabungkan menjadi satu jawapan AI.
   - Dokumentasi Google berkata AI Overviews dan AI Mode "may use" (mungkin menggunakan) teknik ini. Google tidak memberi bilangan sub-carian dan tidak menyenaraikannya.
   - Google berkata tiada pengoptimuman khas diperlukan, dan memberi amaran bahawa halaman berasingan bagi setiap pertanyaan fan-out boleh melanggar dasar spam penyalahgunaan kandungan berskala.
-  - Robby Stein dari Google pernah berkata sistem itu boleh mencari topik yang tidak disebut pengguna, dan Deep Search boleh menjalankan berpuluh-puluh malah beratus-ratus carian.
+  - Seorang ketua produk Google Search pernah berkata sistem itu boleh mencari topik yang tidak disebut pengguna, dan Deep Search boleh menjalankan berpuluh-puluh malah beratus-ratus carian.
   - Tindak balas yang munasabah ialah satu halaman kukuh yang menjawab soalan susulan yang akan ditanya pembaca, serta menyemak tera AI peringkat halaman dalam Search Console.
 sources:
   - title: AI features and your website (Google Search Central, dikemas kini 10 Disember 2025)
@@ -80,7 +80,7 @@ Panduan pengoptimuman AI Google yang berasingan, dikemas kini pada 10 Julai 2026
 
 ## Apa yang ditambah oleh seorang eksekutif Google
 
-Dalam temu bual Julai 2025 yang dilaporkan Search Engine Journal, Robby Stein dari Google menerangkan model bahasa yang membaca soalan dan mencipta carian berkaitan, sebahagiannya tentang topik yang tidak pernah disebut pengguna. Contohnya ialah pertanyaan tentang aktiviti di Nashville bersama kumpulan, yang boleh menghasilkan sub-soalan tentang restoran, bar dan aktiviti untuk kanak-kanak. Bagi Deep Search, mod yang lebih berat, penerangannya menunjukkan berpuluh-puluh malah beratus-ratus carian latar belakang dalam beberapa minit. Ini temu bual, bukan spesifikasi teknikal, jadi anggaplah perincian itu sebagai ilustrasi.
+Dalam temu bual Julai 2025 yang dilaporkan Search Engine Journal, seorang ketua produk Google Search menerangkan model bahasa yang membaca soalan dan mencipta carian berkaitan, sebahagiannya tentang topik yang tidak pernah disebut pengguna. Contohnya ialah pertanyaan tentang aktiviti di Nashville bersama kumpulan, yang boleh menghasilkan sub-soalan tentang restoran, bar dan aktiviti untuk kanak-kanak. Bagi Deep Search, mod yang lebih berat, penerangannya menunjukkan berpuluh-puluh malah beratus-ratus carian latar belakang dalam beberapa minit. Ini temu bual, bukan spesifikasi teknikal, jadi anggaplah perincian itu sebagai ilustrasi.
 
 ## Apa yang tidak didokumenkan
 
@@ -98,7 +98,7 @@ Search Console juga tidak menyenaraikannya. Laporan AI generatifnya mengira tera
 - **Jangan buat halaman bagi setiap pertanyaan.** Google menasihatkan supaya tidak membuat halaman berasingan bagi setiap variasi pertanyaan, termasuk pertanyaan fan-out, jika tujuannya memanipulasi kedudukan atau jawapan AI. Google berkata itu melanggar dasar spam penyalahgunaan kandungan berskala, dan bilangan halaman yang banyak tidak menjadikan sesebuah tapak lebih baik.
 - **Tidak perlu llms.txt.** Google berkata Search tidak menggunakannya dan ia tidak membantu mahupun memudaratkan keterlihatan.
 
-<figure class="ph"><img src="/images/articles/query-fan-out-explained-1.jpg" alt="Nota lekat pada grid papan putih, satu daripadanya bertulis how-to" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Walls.io di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/query-fan-out-explained-1.jpg" alt="Nota lekat pada grid papan putih, satu daripadanya bertulis how-to" width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Tindak balas yang munasabah (pandangan kami)
 

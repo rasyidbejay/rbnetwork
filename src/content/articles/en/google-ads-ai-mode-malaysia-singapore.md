@@ -94,11 +94,11 @@ PPC Land read Google's help page on 1 November. Its main points:
 <figcaption style="margin-top:12px;font-size:12px;line-height:16px;font-weight:500;letter-spacing:0.02em;color:var(--ink-muted)">Figure 1. Ads in Google's AI features, as reported. The outlined point is planned, not live. Sources: PPC Land, Search Engine Roundtable.</figcaption>
 </figure>
 
-<figure class="ph"><img src="/images/articles/google-ads-ai-mode-malaysia-singapore-1.jpg" alt="Singapore's financial district skyscrapers across the water, with a curved footbridge in the foreground." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Napon Thiphayamontol on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/google-ads-ai-mode-malaysia-singapore-1.jpg" alt="Singapore's financial district skyscrapers across the water, with a curved footbridge in the foreground." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Why now
 
-Google reported earnings on 28 October. Philipp Schindler, its chief business officer, said ads in AI Mode monetise less than ads in traditional search, according to Search Engine Roundtable and 9to5Google. We did not find a figure for the gap. Several outlets link the expansion to that gap. That link is their reading, and the coverage we read does not show Google saying so about this rollout.
+Google reported earnings on 28 October. Its chief business officer said ads in AI Mode monetise less than ads in traditional search, according to Search Engine Roundtable and 9to5Google. We did not find a figure for the gap. Several outlets link the expansion to that gap. That link is their reading, and the coverage we read does not show Google saying so about this rollout.
 
 ## What we do not know
 

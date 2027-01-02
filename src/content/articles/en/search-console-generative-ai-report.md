@@ -103,7 +103,7 @@ Three counting rules explain most of the confusion we see.
 - **An AI Overview is one position.** Google's definitions page says an AI Overview occupies a single position on the results page, and every link inside it gets that same position. Being the first or the fifth source in the summary looks identical.
 - **AI Mode works like a results page.** Position follows the normal method, and a follow-up question is treated as a new query with its own impressions, positions and clicks.
 
-Google's John Mueller acknowledged the limit in September, saying position for these features is "hard to do in a way that makes it useful", according to Search Engine Journal. The same report noted that an impression can count when the AI Overview loads even if the reader never scrolls to your link. Our reading: treat AI impressions as a measure of eligibility and reach, not attention.
+A Google search advocate acknowledged the limit in September, saying position for these features is "hard to do in a way that makes it useful", according to Search Engine Journal. The same report noted that an impression can count when the AI Overview loads even if the reader never scrolls to your link. Our reading: treat AI impressions as a measure of eligibility and reach, not attention.
 
 <figure style="margin:32px 0">
 <svg class="rbg" style="display:block;width:100%;max-width:560px;height:auto" viewBox="0 0 560 330" role="img" aria-labelledby="rbg-d-title rbg-d-desc" xmlns="http://www.w3.org/2000/svg">

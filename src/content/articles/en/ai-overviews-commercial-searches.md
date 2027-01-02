@@ -82,7 +82,7 @@ One detail cuts the other way. Semrush says the keywords without an AI Overview 
 
 On clicks, the nearest evidence is Pew Research. Among 900 US adults in March 2025, people clicked a normal result link in 8% of visits with an AI summary and 15% without, and clicked a link inside the summary in 1%. That covers all searches, not buying searches, and it is older than the Semrush data. Treat the two as a direction, not a forecast.
 
-<figure class="ph"><img src="/images/articles/ai-overviews-commercial-searches-1.jpg" alt="A miniature shopping cart holding a gold-coloured box, in front of a laptop." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Nataliya Vaitkevich on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/ai-overviews-commercial-searches-1.jpg" alt="A miniature shopping cart holding a gold-coloured box, in front of a laptop." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Does it apply in Malaysia?
 

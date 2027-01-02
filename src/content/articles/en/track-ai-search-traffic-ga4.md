@@ -19,7 +19,7 @@ sources:
     url: https://support.google.com/analytics/answer/13051316
   - title: ChatGPT traffic drop appears to be a tracking problem (Search Engine Journal, 15 October 2026)
     url: https://www.searchenginejournal.com/chatgpt-traffic-drop-appears-to-be-a-tracking-problem/
-  - title: ChatGPT UTM tag loss was a bug, says Adobe's Huesler (Relevant Audience, October 2026)
+  - title: ChatGPT UTM tag loss was a bug, says Adobe (Relevant Audience, October 2026)
     url: https://www.relevantaudience.com/analytics/chatgpt-utm-tag-bug-fixed-openai-confirmed-adobe/
   - title: Optimizing your website for generative AI features on Google Search (Google Search Central, updated 10 July 2026)
     url: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
@@ -93,7 +93,7 @@ Google's help page has its own AI assistants example and says custom channel gro
 
 ## The October ChatGPT tagging gap
 
-From about 8 October, ChatGPT's inline links reportedly stopped carrying the `utm_source=chatgpt.com` tag, and most clicks carry no referrer either, so many visits fell into Direct. Search Engine Journal and Relevant Audience report that Adobe's Cedric Huesler was told by OpenAI that it was a bug, and that a fix began rolling out early on 15 October. We found no public statement from OpenAI, so the confirmation is secondhand. Links in the Sources panel and shopping links kept their tags.
+From about 8 October, ChatGPT's inline links reportedly stopped carrying the `utm_source=chatgpt.com` tag, and most clicks carry no referrer either, so many visits fell into Direct. Search Engine Journal and Relevant Audience report that someone at Adobe was told by OpenAI that it was a bug, and that a fix began rolling out early on 15 October. We found no public statement from OpenAI, so the confirmation is secondhand. Links in the Sources panel and shopping links kept their tags.
 
 What to do:
 
@@ -101,7 +101,7 @@ What to do:
 - **Read ChatGPT and Direct together** for the affected pages and your homepage, instead of treating the dip as lost traffic.
 - **Do not rebuild your reports around one week.** No backfill has been announced, so those Direct visits stay in Direct.
 
-<figure class="ph"><img src="/images/articles/track-ai-search-traffic-ga4-1.jpg" alt="A laptop on a grey sofa showing an analytics dashboard with charts and a world map." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Lukas Blazek on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/track-ai-search-traffic-ga4-1.jpg" alt="A laptop on a grey sofa showing an analytics dashboard with charts and a world map." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Report it honestly
 

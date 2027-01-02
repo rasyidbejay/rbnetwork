@@ -94,11 +94,11 @@ PPC Land membaca halaman bantuan Google pada 1 November. Perkara utamanya:
 <figcaption style="margin-top:12px;font-size:12px;line-height:16px;font-weight:500;letter-spacing:0.02em;color:var(--ink-muted)">Rajah 1. Iklan dalam ciri AI Google, seperti dilaporkan. Titik berbingkai ialah rancangan, belum aktif. Sumber: PPC Land, Search Engine Roundtable.</figcaption>
 </figure>
 
-<figure class="ph"><img src="/images/articles/google-ads-ai-mode-malaysia-singapore-1.jpg" alt="Pencakar langit daerah kewangan Singapura di seberang air, dengan jejantas melengkung di latar depan." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Napon Thiphayamontol di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/google-ads-ai-mode-malaysia-singapore-1.jpg" alt="Pencakar langit daerah kewangan Singapura di seberang air, dengan jejantas melengkung di latar depan." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Kenapa sekarang
 
-Google melaporkan hasil kewangan pada 28 Oktober. Philipp Schindler, ketua pegawai perniagaannya, berkata iklan dalam AI Mode menjana pendapatan lebih rendah daripada iklan dalam carian tradisional, menurut Search Engine Roundtable dan 9to5Google. Kami tidak menemui angka bagi jurang itu. Beberapa media mengaitkan pengembangan ini dengan jurang tersebut. Itu tafsiran mereka, dan liputan yang kami baca tidak menunjukkan Google berkata demikian tentang pelancaran ini.
+Google melaporkan hasil kewangan pada 28 Oktober. Ketua pegawai perniagaannya berkata iklan dalam AI Mode menjana pendapatan lebih rendah daripada iklan dalam carian tradisional, menurut Search Engine Roundtable dan 9to5Google. Kami tidak menemui angka bagi jurang itu. Beberapa media mengaitkan pengembangan ini dengan jurang tersebut. Itu tafsiran mereka, dan liputan yang kami baca tidak menunjukkan Google berkata demikian tentang pelancaran ini.
 
 ## Perkara yang belum diketahui
 

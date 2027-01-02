@@ -12,7 +12,7 @@ summary:
   - Query fan-out means one question is split into several related searches that run at once, and the results are combined into one AI answer.
   - Google's documentation says AI Overviews and AI Mode "may use" it. It gives no number of sub-searches and does not list them.
   - Google says no special optimisation is needed, and warns that a separate page for every fan-out query can break its scaled content abuse policy.
-  - Robby Stein of Google has said the system can search topics the user never mentioned, and that Deep Search can run dozens or even hundreds of searches.
+  - A Google Search product lead has said the system can search topics the user never mentioned, and that Deep Search can run dozens or even hundreds of searches.
   - A sensible response is one strong page that answers the follow-up questions a reader would ask, plus a check of page-level AI impressions in Search Console.
 sources:
   - title: AI features and your website (Google Search Central, updated 10 December 2025)
@@ -80,7 +80,7 @@ Google's separate AI optimisation guide, updated on 10 July 2026, defines fan-ou
 
 ## What a Google executive has added
 
-In a July 2025 interview reported by Search Engine Journal, Google's Robby Stein described a language model reading the question and creating related searches, some on topics the user never mentioned. His example was a query about things to do in Nashville with a group, which could produce sub-questions about restaurants, bars and activities for children. For Deep Search, a heavier mode, his account points to dozens or even hundreds of background searches over several minutes. That is an interview, not a technical specification, so treat the detail as illustrative.
+In a July 2025 interview reported by Search Engine Journal, a Google Search product lead described a language model reading the question and creating related searches, some on topics the user never mentioned. The example was a query about things to do in Nashville with a group, which could produce sub-questions about restaurants, bars and activities for children. For Deep Search, a heavier mode, the account points to dozens or even hundreds of background searches over several minutes. That is an interview, not a technical specification, so treat the detail as illustrative.
 
 ## What is not documented
 
@@ -98,7 +98,7 @@ Nor does Search Console list them. Its generative AI report counts impressions b
 - **No page per query.** Google advises against making a separate page for every query variation, fan-out queries included, when the aim is to manipulate rankings or AI responses. It says that "violates Google's scaled content abuse spam policy", and that a large number of pages does not make a site better.
 - **No need for llms.txt.** Google says Search does not use it and that it neither helps nor harms visibility.
 
-<figure class="ph"><img src="/images/articles/query-fan-out-explained-1.jpg" alt="Sticky notes on a whiteboard grid, one reading how-to" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Walls.io on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/query-fan-out-explained-1.jpg" alt="Sticky notes on a whiteboard grid, one reading how-to" width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## A sensible response (our view)
 

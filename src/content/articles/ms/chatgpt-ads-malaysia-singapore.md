@@ -97,7 +97,7 @@ Bagi kelayakan, halaman ketersediaan OpenAI ialah sumber paling jelas. Ia menyen
 
 Halaman pendaftaran menerangkan tiga langkah: cipta kempen dengan bajet dan matlamat, tambah butiran iklan melalui muat naik pukal atau dalam alat itu, kemudian lancar dan belajar. Iklan mesti lulus semakan sebelum dipaparkan, dan akaun yang belum disahkan atau masalah pengebilan juga boleh menghentikannya.
 
-<figure class="ph"><img src="/images/articles/chatgpt-ads-malaysia-singapore-1.jpg" alt="Buku kulit lembut yang terbuka dengan kanta pembesar di atas halaman bercetak." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: ethan di Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/chatgpt-ads-malaysia-singapore-1.jpg" alt="Buku kulit lembut yang terbuka dengan kanta pembesar di atas halaman bercetak." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Format, pengukuran dan kos
 
@@ -117,7 +117,7 @@ OpenAI berkata ia merahsiakan perbualan daripada pengiklan, tidak menjual data p
 
 Kedua-duanya bukan pengganti. Kerana OpenAI berkata iklan tidak mempengaruhi jawapan, membayar tidak boleh membeli tempat dalam apa yang ChatGPT tulis. Iklan berbayar ialah penempatan berlabel. Petikan diperoleh, dan ia bergantung pada halaman anda. Itulah sebabnya kami membaca ini sebagai pilihan tentang masa dan pengukuran, bukan pertandingan.
 
-<figure class="ph"><img src="/images/articles/chatgpt-ads-malaysia-singapore-2.jpg" alt="Jam penggera analog merah jambu di atas rak kayu bersebelahan lampu putih." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Ardi Evans di Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/chatgpt-ads-malaysia-singapore-2.jpg" alt="Jam penggera analog merah jambu di atas rak kayu bersebelahan lampu putih." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 <figure style="margin:32px 0">
 <svg class="rbg" style="display:block;width:100%;max-width:560px;height:auto" viewBox="0 0 560 312" role="img" aria-labelledby="rbg-b2-title rbg-b2-desc" xmlns="http://www.w3.org/2000/svg">

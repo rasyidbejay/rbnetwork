@@ -9,8 +9,8 @@ draft: false
 cover: /images/articles/facebook-answers-ai-pages-google.jpg
 coverAlt: Close-up of one hand tapping the screen of a phone held in the other hand.
 summary:
-  - AI-written Facebook Answers pages under facebook.com/fb-answers/ are reportedly indexed by Google, with Glenn Gabe citing about 6 million URLs.
-  - Calling them scaled content abuse is Glenn Gabe's judgement. In the coverage we read, Google has not commented.
+  - AI-written Facebook Answers pages under facebook.com/fb-answers/ are reportedly indexed by Google, with an SEO consultant citing about 6 million URLs.
+  - Calling them scaled content abuse is an SEO consultant's judgement. In the coverage we read, Google has not commented.
   - Google's spam policy tests the purpose of the pages, not whether AI wrote them, so outsiders cannot settle the case.
   - For a small publisher the lesson is narrow. This is one case on a very large domain, and it is not evidence that mass-produced pages are safe or unsafe.
 sources:
@@ -22,9 +22,9 @@ faq:
   - question: What are Facebook Answers pages?
     answer: They are AI-generated pages under facebook.com/fb-answers/. Each summarises a topic using public Facebook posts and pages, and Search Engine Roundtable reports that Google has indexed pages from the directory.
   - question: How many of these pages are in Google?
-    answer: About 6 million, based on a screenshot of a check against Google's index that Glenn Gabe and Search Engine Roundtable cite. The method is not stated, so treat it as an order of magnitude and not a precise count.
+    answer: About 6 million, based on a screenshot of a check against Google's index that an SEO consultant and Search Engine Roundtable cite. The method is not stated, so treat it as an order of magnitude and not a precise count.
   - question: Is this scaled content abuse?
-    answer: That is Glenn Gabe's assessment. Google's policy asks whether pages were made mainly to manipulate rankings or to help people, and Google has not commented in the coverage we read. Nobody outside Google can settle it.
+    answer: That is an SEO consultant's assessment. Google's policy asks whether pages were made mainly to manipulate rankings or to help people, and Google has not commented in the coverage we read. Nobody outside Google can settle it.
   - question: Does Google ban AI-written pages?
     answer: Not as such. The policy says the problem is mass-producing pages without adding value, however they are made. Using generative AI to make many pages that add nothing for users is one of its listed examples.
   - question: Should I copy this approach on my own site?
@@ -39,12 +39,12 @@ A directory of AI-written pages on facebook.com is reportedly showing up in Goog
 
 Facebook Answers pages sit under facebook.com/fb-answers/. Each is an AI-written summary of a topic, built from public Facebook posts and pages. Search Engine Roundtable reported on 5 November that Google has indexed pages from the directory and that they appear in results.
 
-Two people are credited with spotting it. Saul Westbrook of Peripheral Creative says he noticed in June 2026 that Meta had quietly got millions of these pages indexed. Glenn Gabe says the directory began filling in July, and shows pages ranking for millions of queries in standard results, AI Overviews and AI Mode.
+Two people are credited with spotting it. Someone at Peripheral Creative says they noticed in June 2026 that Meta had quietly got millions of these pages indexed. An SEO consultant says the directory began filling in July, and shows pages ranking for millions of queries in standard results, AI Overviews and AI Mode.
 
 <figure style="margin:32px 0">
 <svg class="rbg" style="display:block;width:100%;max-width:600px;height:auto" viewBox="0 0 600 250" role="img" aria-labelledby="rbg-c2-title rbg-c2-desc" xmlns="http://www.w3.org/2000/svg">
 <title id="rbg-c2-title">Facebook Answers, fact and opinion</title>
-<desc id="rbg-c2-desc">Two columns. Reported as fact, with a source named for each item: the directory exists, pages are AI summaries of public posts, Google has indexed them, about 6 million URLs are indexed. Opinion or unconfirmed: scaled content abuse is Glenn Gabe's view, the pages will not stay indexed is Barry Schwartz's expectation, Instagram doing the same is a rumour.</desc>
+<desc id="rbg-c2-desc">Two columns. Reported as fact, with a source named for each item: the directory exists, pages are AI summaries of public posts, Google has indexed them, about 6 million URLs are indexed. Opinion or unconfirmed: scaled content abuse is an SEO consultant's view, the pages will not stay indexed is the Search Engine Roundtable editor's expectation, Instagram doing the same is a rumour.</desc>
 <style>
 .rbg text { font-family: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
 .rbg .lab { font-size: 16px; font-weight: 500; fill: var(--ink, #1B1B18); }
@@ -62,8 +62,8 @@ Two people are credited with spotting it. Saul Westbrook of Peripheral Creative 
 <text class="sub" x="34" y="166">About 6 million URLs (estimate)</text>
 <text class="sub" x="34" y="196">Seen in AI Overviews and AI Mode</text>
 <text class="lab" x="334" y="42">Opinion or unconfirmed</text>
-<text class="sub" x="334" y="76">Scaled content abuse (Gabe)</text>
-<text class="sub" x="334" y="106">Will not stay indexed (Schwartz)</text>
+<text class="sub" x="334" y="76">Scaled content abuse (consultant)</text>
+<text class="sub" x="334" y="106">Will not stay indexed (editor)</text>
 <text class="sub" x="334" y="136">Instagram does the same (rumour)</text>
 <text class="sub" x="334" y="166">Traffic estimates (not checked)</text>
 <text class="sub" x="334" y="196">Google has not commented</text>
@@ -73,9 +73,9 @@ Two people are credited with spotting it. Saul Westbrook of Peripheral Creative 
 
 ## What the figures are worth
 
-The roughly 6 million figure comes from a screenshot of a check against Google's index, and the report does not say which query was used. Westbrook also shared Semrush traffic estimates for the directory, but the report does not print them, and we have not verified any traffic figure. Treat all of these as rough. Anyone outside a company can only estimate how many of its pages Google holds, which is why we call the 6 million an order of magnitude and not a count.
+The roughly 6 million figure comes from a screenshot of a check against Google's index, and the report does not say which query was used. The same person also shared Semrush traffic estimates for the directory, but the report does not print them, and we have not verified any traffic figure. Treat all of these as rough. Anyone outside a company can only estimate how many of its pages Google holds, which is why we call the 6 million an order of magnitude and not a count.
 
-<figure class="ph"><img src="/images/articles/facebook-answers-ai-pages-google-1.jpg" alt="Edges of a tall stack of white paper sheets, in black and white." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Michaela St on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/facebook-answers-ai-pages-google-1.jpg" alt="Edges of a tall stack of white paper sheets, in black and white." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## What Google's policy actually tests
 
@@ -89,7 +89,7 @@ Our reading, with both sides stated. A defender could say each page summarises w
 
 ## What we are not claiming
 
-- We are not claiming Google will act, or that it will not. Barry Schwartz expects the pages not to stay indexed for long, which is his view.
+- We are not claiming Google will act, or that it will not. The editor of Search Engine Roundtable expects the pages not to stay indexed for long, which is the editor's view.
 - We are not repeating monthly visit estimates, because we could not check them.
 - We are not saying AI-written content is penalised. Google's policy says otherwise.
 

@@ -61,7 +61,7 @@ Kami tidak menemui tinjauan bebas tentang harga tapak web di Malaysia, jadi kami
 
 Kami tidak menemui agensi Malaysia yang menerbitkan harga untuk tapak Astro, jadi bersedialah untuk sebut harga khas.
 
-<figure class="ph"><img src="/images/articles/wordpress-vs-astro-small-business-1.jpg" alt="Pintu besi hijau sebuah kedai kecil, separuh terbuka menampakkan basikal dan barang di dalam." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Annelie Valera di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/wordpress-vs-astro-small-business-1.jpg" alt="Pintu besi hijau sebuah kedai kecil, separuh terbuka menampakkan basikal dan barang di dalam." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Kos berjalan selepas tapak dilancarkan
 

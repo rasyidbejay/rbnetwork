@@ -63,7 +63,7 @@ Sebaliknya, menggunakan AI juga bukan satu pelanggaran dengan sendirinya. Pandua
 
 AI Mode mungkin menjalankan beberapa carian berkaitan di sebalik satu soalan, seperti yang dihuraikan dalam [penerangan kami tentang query fan-out](/ms/ai-search/query-fan-out-explained/). Ada nasihat kini yang mencadangkan satu halaman bagi setiap sub-pertanyaan yang diteka. Panduan pengoptimuman AI Google, dikemas kini pada 2 Disember 2026, menjawabnya secara langsung. Kandungan berasingan bagi setiap variasi cara orang mencari, jika dibuat terutamanya untuk memanipulasi kedudukan atau jawapan AI, melanggar dasar penyalahgunaan kandungan berskala. Panduan itu menambah bahawa jumlah halaman yang tinggi tidak menjadikan tapak web lebih berkualiti atau lebih relevan.
 
-<figure class="ph"><img src="/images/articles/programmatic-seo-spam-policy-1.jpg" alt="Deretan peti pos bernombor dengan bingkai hijau kebiruan yang sama." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Jackie A di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/programmatic-seo-spam-policy-1.jpg" alt="Deretan peti pos bernombor dengan bingkai hijau kebiruan yang sama." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Bila halaman templat kekal berguna (tafsiran kami)
 

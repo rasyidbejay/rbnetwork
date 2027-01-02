@@ -75,7 +75,7 @@ Many builders output a single-page app. The first HTML the server sends is an em
 
 None of these checks needs code, but note each result with the date so you can compare after you make changes. Run checks 1 and 2 on three kinds of page: the home page, a typical inner page and a page that loads data, such as a product list. A builder can render some pages well and others badly, so one good result proves little.
 
-<figure class="ph"><img src="/images/articles/ai-built-website-seo-1.jpg" alt="Close-up of a hand-drawn website wireframe with image boxes and lines of placeholder text." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: picjumbo.com on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/ai-built-website-seo-1.jpg" alt="Close-up of a hand-drawn website wireframe with image boxes and lines of placeholder text." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Prompts to give your builder
 

@@ -43,11 +43,11 @@ On 15 October Google announced five changes to AI Mode and AI Overviews that are
 
 This is a news piece, so we stick to what Google has said and mark the places where we are reading between the lines.
 
-<figure class="ph"><img src="/images/articles/google-ai-answers-more-links-1.jpg" alt="Tall wooden shelves packed with old leather-bound books in dim, warm light." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Peter Herrmann on Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/google-ai-answers-more-links-1.jpg" alt="Tall wooden shelves packed with old leather-bound books in dim, warm light." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## What changed on 15 October
 
-Hema Budaraju, a vice president of product management at Google, published the update on Google's blog under the title "More ways to connect with the web from Search". It says AI Mode and AI Overviews are getting clearer inline links, more context about sources and more timely articles. It also says the number of people using the Preferred Sources feature has grown by more than seven times since the start of the year.
+A vice president of product management at Google published the update on Google's blog under the title "More ways to connect with the web from Search". It says AI Mode and AI Overviews are getting clearer inline links, more context about sources and more timely articles. It also says the number of people using the Preferred Sources feature has grown by more than seven times since the start of the year.
 
 ## The five changes, one by one
 
@@ -121,7 +121,7 @@ Google's post makes no claim about traffic. Independent studies before this upda
 
 Reporting is also limited. A report from Search Engine Journal on 17 October notes that Search Console gives each link in an AI Overview the position of the whole overview, so a link moved higher will not look better in the position column. [Our guide to the generative AI report](/ai-search/search-console-generative-ai-report/) explains what it can and cannot show.
 
-<figure class="ph"><img src="/images/articles/google-ai-answers-more-links-2.jpg" alt="A baseplate compass lying on a paper topographic map." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Hendrik Morkel on Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/google-ai-answers-more-links-2.jpg" alt="A baseplate compass lying on a paper topographic map." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Five actions for a business site
 

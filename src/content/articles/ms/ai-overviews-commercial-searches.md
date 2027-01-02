@@ -82,7 +82,7 @@ Satu perincian menunjukkan arah sebaliknya. Semrush berkata kata kunci tanpa AI 
 
 Mengenai klik, bukti terdekat ialah Pew Research. Dalam kalangan 900 orang dewasa AS pada Mac 2025, orang mengklik pautan hasil biasa dalam 8% lawatan yang ada ringkasan AI dan 15% tanpanya, dan mengklik pautan dalam ringkasan itu dalam 1%. Itu meliputi semua carian, bukan carian pembelian, dan lebih lama daripada data Semrush. Anggaplah kedua-duanya sebagai arah, bukan ramalan.
 
-<figure class="ph"><img src="/images/articles/ai-overviews-commercial-searches-1.jpg" alt="Troli beli-belah kecil berisi kotak berwarna emas di hadapan komputer riba." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Nataliya Vaitkevich di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/ai-overviews-commercial-searches-1.jpg" alt="Troli beli-belah kecil berisi kotak berwarna emas di hadapan komputer riba." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Adakah ia terpakai di Malaysia?
 

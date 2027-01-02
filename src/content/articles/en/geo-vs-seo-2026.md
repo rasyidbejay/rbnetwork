@@ -16,7 +16,7 @@ summary:
 sources:
   - title: Optimizing your website for generative AI features on Google Search (Google Search Central, updated 10 July 2026)
     url: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
-  - title: "GEO: Generative Engine Optimization (Aggarwal et al., KDD 2024)"
+  - title: "GEO: Generative Engine Optimization (KDD 2024)"
     url: https://arxiv.org/abs/2311.09735
   - title: Google AI Overview Citations From Top-Ranking Pages Drop Sharply (Search Engine Journal, 2 March 2026)
     url: https://www.searchenginejournal.com/google-ai-overview-citations-from-top-ranking-pages-drop-sharply/568637/
@@ -40,7 +40,7 @@ faq:
   - question: Do AI Overviews reduce clicks to websites?
     answer: Independent studies say clicks per search fall. Pew Research found users clicked a normal result on 8% of visits when an AI summary appeared, against 15% without one. Ahrefs linked AI Overviews with a 58% lower click-through rate for the top result. Google disputes the methods and says total organic clicks are relatively stable.
   - question: What is the GEO research paper?
-    answer: The term comes from a 2023 research paper, GEO, Generative Engine Optimization, by Pranjal Aggarwal and colleagues, published at the KDD conference in 2024. It tested content changes on a research benchmark and reported visibility gains of up to 40% in generative engine responses. It was a benchmark study, not a test on Google's live AI features.
+    answer: The term comes from a 2023 research paper, GEO, Generative Engine Optimization, by a group of researchers, published at the KDD conference in 2024. It tested content changes on a research benchmark and reported visibility gains of up to 40% in generative engine responses. It was a benchmark study, not a test on Google's live AI features.
 ---
 
 Ask ten marketers whether GEO replaces SEO and you will get eleven answers. The question matters because it decides where a small team spends its next month. So we went to the two kinds of evidence that should settle it: what Google itself says, and what independent studies measure.
@@ -53,7 +53,7 @@ The short answer: for Google Search, GEO is not a separate discipline. Google sa
 - **AEO**, answer engine optimisation: helping a page become the direct answer to a question, in a featured snippet, a voice reply or an AI answer.
 - **GEO**, generative engine optimisation: helping content get cited, and described accurately, inside answers that an AI writes.
 
-The term GEO comes from a 2023 paper by Pranjal Aggarwal and colleagues, published at the KDD conference in 2024. It reported that rewriting content could raise visibility in generative engine responses by up to 40%. That figure came from a research benchmark built by the authors, not from Google's live AI features, so it is a useful idea rather than a forecast for your site.
+The term GEO comes from a 2023 paper by a group of researchers, published at the KDD conference in 2024. It reported that rewriting content could raise visibility in generative engine responses by up to 40%. That figure came from a research benchmark built by the authors, not from Google's live AI features, so it is a useful idea rather than a forecast for your site.
 
 ## What Google says
 
@@ -125,7 +125,7 @@ Google's explanation predicts that ranking well and being cited by AI should go 
 <figcaption style="margin-top:12px;font-size:12px;line-height:16px;font-weight:500;letter-spacing:0.02em;color:var(--ink-muted)">Figure 2. Share of visits to a Google results page that ended in a click, from Pew Research Center's browsing study of 900 US adults (March 2025). Google disputes the study's method.</figcaption>
 </figure>
 
-**Google's counterpoint.** In August 2025, Google's head of Search, Liz Reid, wrote that total organic clicks from Search are relatively stable year on year, and that slightly more clicks are now "quality clicks", where people do not quickly return. The post gave no figures, so it is hard to test. Both things can be true at once: fewer clicks per search, more searches overall.
+**Google's counterpoint.** In August 2025, Google's head of Search wrote that total organic clicks from Search are relatively stable year on year, and that slightly more clicks are now "quality clicks", where people do not quickly return. The post gave no figures, so it is hard to test. Both things can be true at once: fewer clicks per search, more searches overall.
 
 ## Where SEO and GEO really differ
 

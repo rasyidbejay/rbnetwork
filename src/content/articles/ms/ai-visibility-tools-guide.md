@@ -23,7 +23,7 @@ sources:
     url: https://developers.google.com/search/docs/appearance/ai-features
   - title: Introducing Search Generative AI performance reports in Search Console (Google Search Central Blog, 3 Jun 2026)
     url: https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports
-  - title: A Reflection on SEO and AI Search in 2025 (Lily Ray)
+  - title: A Reflection on SEO and AI Search in 2025 
     url: https://lilyraynyc.substack.com/p/a-reflection-on-seo-and-ai-search
   - title: Best AI Brand Monitoring Tools in 2026 (Dupple, harga setakat Jun 2026)
     url: https://dupple.com/learn/best-ai-brand-monitoring-tools
@@ -89,9 +89,9 @@ SparkToro dan Gumshoe.ai menjalankan 12 prompt cadangan jenama, meliputi perkara
 
 Yang lebih stabil ialah kekerapan. Bose, Sony, Sennheiser dan Apple muncul dalam 55% hingga 77% jawapan tentang fon kepala. Kesimpulan para pengarang: kekerapan sesuatu jenama muncul merentasi banyak larian ialah isyarat yang lebih baik daripada satu kedudukan, dan alat yang melaporkan "kedudukan AI" boleh mengelirukan.
 
-Bacalah dengan berhati-hati. Gumshoe.ai menjual alat penjejakan AI, dan Rand Fishkin mendedahkan kerjasama itu. Kajian ini belum disemak oleh rakan sejawat. Para pengarangnya berkata masih ada persoalan terbuka tentang berapa banyak larian yang mencukupi, dan sama ada panggilan API berubah-ubah seperti prompt yang ditaip. Ini bukti awam terbaik yang kami temui, bukan keputusan muktamad.
+Bacalah dengan berhati-hati. Gumshoe.ai menjual alat penjejakan AI, dan SparkToro mendedahkan kerjasama itu. Kajian ini belum disemak oleh rakan sejawat. Para pengarangnya berkata masih ada persoalan terbuka tentang berapa banyak larian yang mencukupi, dan sama ada panggilan API berubah-ubah seperti prompt yang ditaip. Ini bukti awam terbaik yang kami temui, bukan keputusan muktamad.
 
-<figure class="ph"><img src="/images/articles/ai-visibility-tools-guide-1.jpg" alt="Tangan pada komputer riba dan buku nota di sebelah helaian carta bercetak di atas meja gelap" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Lukas Blazek di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/ai-visibility-tools-guide-1.jpg" alt="Tangan pada komputer riba dan buku nota di sebelah helaian carta bercetak di atas meja gelap" width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Semakan percuma untuk dicuba dahulu
 
@@ -113,7 +113,7 @@ Panduan kami meliputi [laporan Search Console](/ms/ai-search/search-console-gene
 
 ## Berbaloikah?
 
-Ahrefs menyenaraikan pelan Brand Radar dari sekitar AS$199 hingga AS$699 sebulan, bergantung pada platform. Laman perbandingan menyenaraikan pelan permulaan dari sekitar AS$29 sebulan, tetapi harga kerap berubah dan laman tersebut mungkin menggunakan pautan afiliasi. Perunding SEO Lily Ray berhujah bahawa kini terdapat jauh lebih banyak alat carian AI berbanding pengguna berbayar, dan suite SEO besar sudah menambah versi mereka sendiri.
+Ahrefs menyenaraikan pelan Brand Radar dari sekitar AS$199 hingga AS$699 sebulan, bergantung pada platform. Laman perbandingan menyenaraikan pelan permulaan dari sekitar AS$29 sebulan, tetapi harga kerap berubah dan laman tersebut mungkin menggunakan pautan afiliasi. Seorang perunding SEO terkenal berhujah bahawa kini terdapat jauh lebih banyak alat carian AI berbanding pengguna berbayar, dan suite SEO besar sudah menambah versi mereka sendiri.
 
 Google pula berkata tiada keperluan tambahan atau pengoptimuman khas untuk AI Overviews dan AI Mode. Pandangan kami: bagi tapak kecil, semakan percuma memberi asas perbandingan, dan pelan bulanan menambah sedikit sahaja sehingga anda ada sebab untuk menjejak banyak prompt atau pesaing. Untuk hujah yang lebih luas, lihat [GEO lawan SEO pada 2026](/ms/ai-search/geo-vs-seo-2026/).
 

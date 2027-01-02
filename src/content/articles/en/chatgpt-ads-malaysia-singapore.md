@@ -97,7 +97,7 @@ For eligibility, OpenAI's availability page is the clearest source. It lists bot
 
 The sign-up page describes three steps: create a campaign with a budget and goal, add your ad details by bulk upload or in the tool, then launch and learn. Ads must pass review before they serve, and an unverified account or a billing problem can also stop them.
 
-<figure class="ph"><img src="/images/articles/chatgpt-ads-malaysia-singapore-1.jpg" alt="An open paperback with a magnifying glass resting on the printed page." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: ethan on Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/chatgpt-ads-malaysia-singapore-1.jpg" alt="An open paperback with a magnifying glass resting on the printed page." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Formats, measurement and cost
 
@@ -117,7 +117,7 @@ OpenAI says it keeps conversations private from advertisers, does not sell custo
 
 The two are not substitutes. Because OpenAI says ads do not influence answers, paying cannot buy a place in what ChatGPT writes. A paid ad is a labelled placement. A citation is earned, and it depends on your pages. That is why we read this as a choice about timing and measurement, not a contest.
 
-<figure class="ph"><img src="/images/articles/chatgpt-ads-malaysia-singapore-2.jpg" alt="A pink analogue alarm clock on a wooden shelf beside a white lamp." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Ardi Evans on Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/chatgpt-ads-malaysia-singapore-2.jpg" alt="A pink analogue alarm clock on a wooden shelf beside a white lamp." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 <figure style="margin:32px 0">
 <svg class="rbg" style="display:block;width:100%;max-width:560px;height:auto" viewBox="0 0 560 312" role="img" aria-labelledby="rbg-b2-title rbg-b2-desc" xmlns="http://www.w3.org/2000/svg">

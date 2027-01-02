@@ -43,11 +43,11 @@ Pada 15 Oktober Google mengumumkan lima perubahan pada AI Mode dan AI Overviews 
 
 Ini artikel berita, jadi kami berpegang pada apa yang Google sebut dan menandakan bahagian yang merupakan bacaan kami sendiri.
 
-<figure class="ph"><img src="/images/articles/google-ai-answers-more-links-1.jpg" alt="Rak kayu tinggi penuh buku lama bersampul kulit dalam cahaya malap yang hangat." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Peter Herrmann di Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/google-ai-answers-more-links-1.jpg" alt="Rak kayu tinggi penuh buku lama bersampul kulit dalam cahaya malap yang hangat." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Apa yang berubah pada 15 Oktober
 
-Hema Budaraju, naib presiden pengurusan produk di Google, menerbitkan kemas kini itu di blog Google dengan tajuk "More ways to connect with the web from Search". Ia menyatakan AI Mode dan AI Overviews akan mendapat pautan sebaris (inline links) yang lebih jelas, lebih banyak konteks tentang sumber dan lebih banyak artikel terkini. Ia juga menyatakan bilangan orang yang menggunakan ciri Preferred Sources meningkat lebih tujuh kali ganda sejak awal tahun.
+Seorang naib presiden pengurusan produk di Google menerbitkan kemas kini itu di blog Google dengan tajuk "More ways to connect with the web from Search". Ia menyatakan AI Mode dan AI Overviews akan mendapat pautan sebaris (inline links) yang lebih jelas, lebih banyak konteks tentang sumber dan lebih banyak artikel terkini. Ia juga menyatakan bilangan orang yang menggunakan ciri Preferred Sources meningkat lebih tujuh kali ganda sejak awal tahun.
 
 ## Lima perubahan, satu persatu
 
@@ -121,7 +121,7 @@ Catatan Google tidak membuat sebarang dakwaan tentang trafik. Kajian bebas sebel
 
 Pelaporan juga terhad. Laporan Search Engine Journal pada 17 Oktober menyatakan Search Console memberikan setiap pautan dalam AI Overview kedudukan keseluruhan overview itu, jadi pautan yang dialihkan lebih tinggi tidak akan kelihatan lebih baik dalam ruangan kedudukan. [Panduan kami tentang laporan generative AI](/ms/ai-search/search-console-generative-ai-report/) menerangkan apa yang boleh dan tidak boleh ditunjukkannya.
 
-<figure class="ph"><img src="/images/articles/google-ai-answers-more-links-2.jpg" alt="Kompas berdasar lutsinar di atas peta topografi kertas." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Hendrik Morkel di Unsplash</figcaption></figure>
+<figure class="ph"><img src="/images/articles/google-ai-answers-more-links-2.jpg" alt="Kompas berdasar lutsinar di atas peta topografi kertas." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Lima tindakan untuk laman perniagaan
 

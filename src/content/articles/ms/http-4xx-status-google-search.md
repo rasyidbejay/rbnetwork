@@ -10,7 +10,7 @@ cover: /images/articles/http-4xx-status-google-search.jpg
 coverAlt: Barisan kabel tampal gentian optik biru dan putih yang dipasang pada panel rangkaian.
 summary:
   - Dokumentasi Google menyatakan URL yang memulangkan ralat 4xx, selain 429, dianggap tidak wujud, dan yang sudah diindeks akan dibuang daripada indeks.
-  - Gary Illyes berkata tapak VLC, yang memaparkan status 418, dilindungi sementara daripada tercicir kerana ia halaman penting. Ia hilang snippet dan favicon.
+  - Seorang penganalisis carian Google berkata tapak VLC, yang memaparkan status 418, dilindungi sementara daripada tercicir kerana ia halaman penting. Ia hilang snippet dan favicon.
   - Itu satu kes pada satu tapak. Tiada apa-apa yang menunjukkan tapak biasa akan dilindungi, dan dokumentasi menyatakan sebaliknya.
   - Semak apa yang dipulangkan halaman ralat anda, baiki soft 404, dan jangan bergantung pada dikekalkan dalam indeks.
 sources:
@@ -26,24 +26,24 @@ faq:
   - question: Adakah 410 dibuang lebih cepat daripada 404?
     answer: Dokumentasi Google melayan semua kod 4xx kecuali 429 dengan cara yang sama, jadi kami tidak boleh menjanjikan perbezaan. Sesetengah laman pihak ketiga mendakwa 410 lebih pantas, dan kami tidak dapat mengesahkannya daripada Google.
   - question: Apa yang berlaku dengan status 418?
-    answer: Dokumentasi Google menyatakan kod luar biasa seperti 418 tidak diliputi. Dalam kes VLC, Gary Illyes berkata ia dilayan seperti ralat 4xx yang lain, pada dasarnya sebagai tidak ditemui.
+    answer: Dokumentasi Google menyatakan kod luar biasa seperti 418 tidak diliputi. Dalam kes VLC, seorang penganalisis carian Google berkata ia dilayan seperti ralat 4xx yang lain, pada dasarnya sebagai tidak ditemui.
   - question: Bagaimana pula dengan ralat 429 dan 5xx?
     answer: Perangkak Google memperlahankan rangkakan. URL yang sudah diindeks dikekalkan untuk seketika, tetapi akhirnya dibuang jika ralat berterusan.
   - question: Apakah soft 404?
     answer: Halaman yang memulangkan status 200 tetapi sebenarnya halaman ralat, seperti templat kosong. Search Console menandakannya. Jika halaman sudah tiada tanpa pengganti, pulangkan 404 atau 410 yang sebenar.
   - question: Kenapa VLC hilang favicon?
-    answer: Apabila halaman tidak dapat dibaca, Google tidak lagi tahu kandungannya, jadi ia hanya menunjukkan pautan dan tajuk terakhir yang elok, tanpa snippet dan tanpa favicon. VLC kini memulangkan 200, dan Gary Illyes menjangka favicon akan kembali.
+    answer: Apabila halaman tidak dapat dibaca, Google tidak lagi tahu kandungannya, jadi ia hanya menunjukkan pautan dan tajuk terakhir yang elok, tanpa snippet dan tanpa favicon. VLC kini memulangkan 200, dan penganalisis itu menjangka favicon akan kembali.
 ---
 
 Komen daripada Google minggu ini mudah disalah baca sebagai "ralat 4xx selamat". Ia tidak selamat. Inilah yang berlaku kepada VLC, apa kata dokumentasi Google, dan apa yang perlu disemak pada tapak anda sendiri.
 
 ## Apa yang berlaku kepada VLC
 
-Search Engine Roundtable melaporkan pada 5 November bahawa laman web VLC kehilangan favicon dalam hasil Google. Gary Illyes dari Google mengulas di LinkedIn. Tapak VLC memaparkan HTTP 418, kod "I'm a teapot", dan Google melayannya seperti ralat 4xx yang lain, pada dasarnya sebagai tidak ditemui.
+Search Engine Roundtable melaporkan pada 5 November bahawa laman web VLC kehilangan favicon dalam hasil Google. Seorang penganalisis carian Google mengulas di LinkedIn. Tapak VLC memaparkan HTTP 418, kod "I'm a teapot", dan Google melayannya seperti ralat 4xx yang lain, pada dasarnya sebagai tidak ditemui.
 
-Oleh kerana VLC salah satu halaman terpenting di internet, kata Illyes, Search melindungi URL itu buat sementara daripada tercicir terus daripada indeks. Kesan sampingannya, Google tidak lagi tahu apa kandungan halaman itu, lalu hanya menunjukkan pautan dan tajuk terakhir yang elok, tanpa snippet dan tanpa favicon. VLC kini memulangkan 200 dengan kandungan, dan beliau menjangka favicon akan kembali.
+Oleh kerana VLC salah satu halaman terpenting di internet, kata penganalisis itu, Search melindungi URL itu buat sementara daripada tercicir terus daripada indeks. Kesan sampingannya, Google tidak lagi tahu apa kandungan halaman itu, lalu hanya menunjukkan pautan dan tajuk terakhir yang elok, tanpa snippet dan tanpa favicon. VLC kini memulangkan 200 dengan kandungan, dan penganalisis itu menjangka favicon akan kembali.
 
-Barry Schwartz menawarkan bacaan lain: tapak itu masih muncul apabila dicari mengikut nama, dan itu mungkin sekadar mencerminkan betapa pentingnya ia. Itu tafsirannya.
+Editor Search Engine Roundtable menawarkan bacaan lain: tapak itu masih muncul apabila dicari mengikut nama, dan itu mungkin sekadar mencerminkan betapa pentingnya ia. Itu tafsiran editor tersebut.
 
 Tiga perkara tidak diketahui. Apa maksud "penting" bagi Google. Berapa lama "sementara" itu. Dan sama ada perkara seumpama ini terpakai kepada tapak biasa. Tiada apa dalam laporan itu yang mengatakan ia terpakai.
 
@@ -66,7 +66,7 @@ Soft 404 ialah halaman yang memulangkan 200 tetapi sebenarnya halaman ralat. Sea
 
 Halaman 404 tersuai wajar disemak. Google mencatat ia dibuat untuk pengguna, jadi pelayan tetap mesti memulangkan status 404. Jika tidak, halaman ralat itu sendiri mungkin diindeks.
 
-<figure class="ph"><img src="/images/articles/http-4xx-status-google-search-1.jpg" alt="Lebuh raya kosong yang disekat merentasi semua lorong oleh penghadang merah putih." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Foto: Jeffry Surianto di Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/http-4xx-status-google-search-1.jpg" alt="Lebuh raya kosong yang disekat merentasi semua lorong oleh penghadang merah putih." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Dari mana datangnya ralat 4xx yang tidak disengajakan
 

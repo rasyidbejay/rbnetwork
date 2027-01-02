@@ -9,7 +9,7 @@ draft: false
 cover: /images/articles/chatgpt-search-volume-claim.jpg
 coverAlt: Hands typing on an illuminated laptop keyboard in a dark room.
 summary:
-  - In an interview published on 3 November 2026, OpenAI's Adam Fry said ChatGPT's volume of search-like queries is roughly one fifth of Google's.
+  - In an interview published on 3 November 2026, the head of ChatGPT's consumer product said ChatGPT's volume of search-like queries is roughly one fifth of Google's.
   - OpenAI has not published how it counts a search. Search Engine Land reports it has not explained the comparison, and Google has not confirmed or disputed it.
   - An older vendor estimate used other methods and landed far lower, so the answer depends on the definition.
   - For a site owner the useful number is your own AI referral traffic, not a global ratio.
@@ -26,7 +26,7 @@ sources:
     url: https://peec.ai/blog/the-real-search-engine-market-share-of-chatgpt
 faq:
   - question: What did OpenAI actually claim?
-    answer: Adam Fry, who leads ChatGPT's consumer product, told Big Technology that the volume of search-like queries on ChatGPT is roughly one fifth the volume of Google's queries. The wording is a ratio of query volumes, not a market share.
+    answer: The head of ChatGPT's consumer product told Big Technology that the volume of search-like queries on ChatGPT is roughly one fifth the volume of Google's queries. The wording is a ratio of query volumes, not a market share.
   - question: Is it really 1 trillion searches a year?
     answer: That figure is a Search Engine Land headline, and we could not open the article. OpenAI's own wording was a ratio, so any total depends on which Google figure someone multiplies it by.
   - question: How does OpenAI count a search?
@@ -43,7 +43,7 @@ A headline says ChatGPT now handles a fifth of Google's search volume. The sente
 
 ## What was actually said
 
-Adam Fry, who leads ChatGPT's consumer product, told Alex Kantrowitz of Big Technology that the volume of search-like queries on ChatGPT is now roughly one fifth the volume of Google's queries. Business Insider quoted him, and Big Technology published the interview on 3 November 2026, after an OpenAI-hosted dinner in New York.
+The head of ChatGPT's consumer product told Big Technology that the volume of search-like queries on ChatGPT is now roughly one fifth the volume of Google's queries. Business Insider quoted the remark, and Big Technology published the interview on 3 November 2026, after an OpenAI-hosted dinner in New York.
 
 Two words carry the weight: "search-like" and "queries". Neither is defined in the coverage we read. Search Engine Land reports that OpenAI has not explained how it counts searches or calculates the comparison, and explainx.ai notes that Google has not confirmed or disputed it. The interview also reportedly gave 1.2 billion weekly users, up from 1 billion two months earlier.
 
@@ -78,7 +78,7 @@ The [Search Engine Land headline](https://searchengineland.com/chatgpt-1-trillio
 <figcaption style="margin-top:12px;font-size:12px;line-height:16px;font-weight:500;letter-spacing:0.02em;color:var(--ink-muted)">Figure 1. Three ways to count a search. Our understanding is that one prompt can lead ChatGPT to send more than one web query. The boxes do not show relative size.</figcaption>
 </figure>
 
-<figure class="ph"><img src="/images/articles/chatgpt-search-volume-claim-1.jpg" alt="A tangled cloth tape measure lying on a pale surface." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Ron Lach on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/chatgpt-search-volume-claim-1.jpg" alt="A tangled cloth tape measure lying on a pale surface." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Why the definition matters
 

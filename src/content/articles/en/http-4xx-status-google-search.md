@@ -10,7 +10,7 @@ cover: /images/articles/http-4xx-status-google-search.jpg
 coverAlt: Rows of blue and white fibre optic patch cables plugged into a network panel.
 summary:
   - Google's documentation says URLs returning 4xx errors, apart from 429, are treated as not existing, and those already indexed are removed from the index.
-  - Gary Illyes said VLC's site, which served a 418 status, was temporarily protected from dropping out because it is an important page. It lost its snippet and favicon.
+  - A Google search analyst said VLC's site, which served a 418 status, was temporarily protected from dropping out because it is an important page. It lost its snippet and favicon.
   - That is one case on one site. Nothing says an ordinary site would be protected, and the documentation says the opposite.
   - Check what your error pages return, fix soft 404s, and do not rely on being kept in the index.
 sources:
@@ -26,24 +26,24 @@ faq:
   - question: Is a 410 removed faster than a 404?
     answer: Google's documentation treats all 4xx codes except 429 the same way, so we cannot promise a difference. Some third-party sites claim 410 is faster, and we could not confirm that from Google.
   - question: What does a 418 status do?
-    answer: Google's documentation says exotic codes such as 418 are not covered. In the VLC case, Gary Illyes said it was treated like other 4xx errors, essentially as not found.
+    answer: Google's documentation says exotic codes such as 418 are not covered. In the VLC case, a Google search analyst said it was treated like other 4xx errors, essentially as not found.
   - question: What happens with 429 and 5xx errors?
     answer: Google's crawlers slow down. Already indexed URLs are kept for a time, but they are eventually dropped if the errors persist.
   - question: What is a soft 404?
     answer: A page that returns a 200 status but is really an error page, such as an empty template. Search Console flags these. If a page is gone with no replacement, return a real 404 or 410.
   - question: Why did VLC lose its favicon?
-    answer: With the page unreadable, Google no longer knew its content, so it showed only the link and the last good title, with no snippet and no favicon. VLC now returns 200, and Gary Illyes expected the favicon to return.
+    answer: With the page unreadable, Google no longer knew its content, so it showed only the link and the last good title, with no snippet and no favicon. VLC now returns 200, and the analyst expected the favicon to return.
 ---
 
 A comment from Google this week is easy to misread as "4xx errors are safe". They are not. Here is what happened with VLC, what Google's documentation says, and what to check on your own site.
 
 ## What happened with VLC
 
-Search Engine Roundtable reported on 5 November that VLC's website had lost its favicon in Google results. Gary Illyes of Google commented on LinkedIn. VLC's site was serving HTTP 418, the "I'm a teapot" code, and Google treated it like other 4xx errors, essentially as not found.
+Search Engine Roundtable reported on 5 November that VLC's website had lost its favicon in Google results. A Google search analyst commented on LinkedIn. VLC's site was serving HTTP 418, the "I'm a teapot" code, and Google treated it like other 4xx errors, essentially as not found.
 
-Because VLC is one of the most important pages on the internet, Illyes said, Search temporarily protected the URL from falling out of the index right away. The side effect was that Google no longer knew what the page contained, so it showed only the link and the last good title, with no snippet and no favicon. VLC now returns 200 with content, and he expected the favicon to come back.
+Because VLC is one of the most important pages on the internet, the analyst said, Search temporarily protected the URL from falling out of the index right away. The side effect was that Google no longer knew what the page contained, so it showed only the link and the last good title, with no snippet and no favicon. VLC now returns 200 with content, and the analyst expected the favicon to come back.
 
-Barry Schwartz offers another reading: the site still appears when you search for it by name, which may simply reflect its importance. That is his interpretation.
+The editor of Search Engine Roundtable offers another reading: the site still appears when you search for it by name, which may simply reflect its importance. That is the editor's interpretation.
 
 Three things are not known. What "important" means to Google. How long "temporarily" lasts. And whether anything like this applies to ordinary sites. Nothing in the report says it does.
 
@@ -66,7 +66,7 @@ A soft 404 is a page that returns 200 but is really an error page. Search Consol
 
 Custom 404 pages deserve a check. Google notes they are made for users, so the server must still return a 404 status. Otherwise the error page may itself be indexed.
 
-<figure class="ph"><img src="/images/articles/http-4xx-status-google-search-1.jpg" alt="An empty highway blocked across all lanes by red and white barriers." width="1600" height="900" loading="lazy" decoding="async"><figcaption>Photo: Jeffry Surianto on Pexels</figcaption></figure>
+<figure class="ph"><img src="/images/articles/http-4xx-status-google-search-1.jpg" alt="An empty highway blocked across all lanes by red and white barriers." width="1600" height="900" loading="lazy" decoding="async"></figure>
 
 ## Where accidental 4xx errors come from
 
